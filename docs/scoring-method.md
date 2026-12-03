@@ -11,6 +11,7 @@
 ```json
 {
   "schemaVersion": 1,
+  "requireObservationPolicy": true,
   "targetCount": 3000,
   "maximumCount": 6000,
   "dailyNewLimit": 450,
@@ -64,7 +65,8 @@
     "retainDuplicateSourceEvidence": true,
     "internalRepositoryAutomationsRequireResearch": true,
     "formalCollectionRequiresReleaseGate": true
-  }
+  },
+  "captureIndividualHotspots": true
 }
 ```
 
