@@ -1,52 +1,60 @@
 {
-  "snapshot_at": "2026-12-03T19:41:10.054Z",
+  "snapshot_at": "2026-12-06T06:37:28.206Z",
   "report_matches_snapshot": true,
-  "started_at": "2026-12-03T19:41:10.054Z",
-  "finished_at": "2026-12-03T19:41:53.931Z",
+  "started_at": "2026-12-06T06:37:28.206Z",
+  "finished_at": "2026-12-06T06:38:13.505Z",
   "collection_status": "success",
   "collection": {
     "repositoriesChecked": 12,
-    "documentsConsidered": 324,
-    "documentsRead": 41,
+    "documentsConsidered": 349,
+    "documentsRead": 42,
     "quotaSkippedBeforeFetch": 0,
-    "observationSkippedBeforeFetch": 283,
-    "exceptionalAdmitted": 0,
-    "admitted": 0,
-    "updated": 35,
-    "rejected": 283,
+    "observationSkippedBeforeFetch": 307,
+    "exceptionalAdmitted": 1,
+    "admitted": 1,
+    "updated": 34,
+    "rejected": 308,
     "failed": 0,
     "sourceRecordsCaptured": 41,
     "validSourceDocuments": 41,
     "mergedSourceCopies": 6,
     "researchCandidates": 0,
-    "sourceRecordsFirstCapturedToday": 0,
-    "sourceRecordsFirstCapturedThisRun": 0,
-    "newSourcesAdmittedToday": 0,
-    "newlyAdmittedThisRun": 0,
+    "sourceRecordsFirstCapturedToday": 1,
+    "sourceRecordsFirstCapturedThisRun": 1,
+    "newSourcesAdmittedToday": 1,
+    "newlyAdmittedThisRun": 1,
     "githubApiRequests": 38,
     "reviewRequired": 0
   },
   "admission": {
     "sourceRecordsCaptured": 41,
-    "publicPrimarySources": 3885,
+    "publicPrimarySources": 3886,
     "mergedSourceCopies": 291,
     "researchCandidates": 4,
     "existingPagesPreserved": 4064,
-    "existingPagesEnriched": 35,
-    "publicPageAdditions": 0,
-    "publicCatalogCount": 4064,
-    "rejectedReads": 0,
+    "existingPagesEnriched": 34,
+    "publicPageAdditions": 1,
+    "publicCatalogCount": 4065,
+    "rejectedReads": 1,
     "quotaSkippedBeforeFetch": 0,
-    "documentsConsidered": 324,
+    "documentsConsidered": 349,
     "note": "采集来源、唯一主来源与新增独立页面分别计数；额度跳过不计为正文读取或格式拒绝。副本保留证据，内部自动化待研究。"
   },
   "catalog": {
     "previous": 4064,
-    "current": 4064,
+    "current": 4065,
     "target": 3000,
     "maximum": 6000
   },
-  "admitted": [],
+  "admitted": [
+    {
+      "skillKey": "designed-by-ai/skills#skills/design-mobile-apps/SKILL.md",
+      "name": "design-mobile-apps",
+      "repository": "designed-by-ai/skills",
+      "path": "skills/design-mobile-apps/SKILL.md",
+      "existingPage": false
+    }
+  ],
   "updated": [
     {
       "skillKey": "vercel-labs/skills#skills/find-skills/SKILL.md",
@@ -60,13 +68,6 @@
       "name": "technical-writer",
       "repository": "vercel-labs/agent-browser",
       "path": ".agents/skills/technical-writer/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "vercel-labs/agent-browser#skill-data/agentcore/SKILL.md",
-      "name": "agentcore",
-      "repository": "vercel-labs/agent-browser",
-      "path": "skill-data/agentcore/SKILL.md",
       "existingPage": true
     },
     {
@@ -296,1985 +297,2160 @@
   ],
   "rejected": [
     {
-      "skillKey": "designed-by-ai/skills#skills/design-mobile-apps/SKILL.md",
-      "repository": "designed-by-ai/skills",
-      "path": "skills/design-mobile-apps/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
+      "skillKey": "vercel-labs/agent-browser#skill-data/agentcore/SKILL.md",
+      "repository": "vercel-labs/agent-browser",
+      "path": "skill-data/agentcore/SKILL.md",
+      "reason": "fetch failed",
+      "at": "2026-12-06T06:37:28.206Z"
     },
     {
-      "skillKey": "isjiamu/gzh-design-skill#SKILL.md",
-      "repository": "isjiamu/gzh-design-skill",
+      "skillKey": "vercel-labs/agent-browser#skill-data/poppy/SKILL.md",
+      "repository": "vercel-labs/agent-browser",
+      "path": "skill-data/poppy/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "nanako0129/sepia#skills/sepia-hemingway/SKILL.md",
+      "repository": "nanako0129/sepia",
+      "path": "skills/sepia-hemingway/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "nanako0129/sepia#skills/sepia-recreate/SKILL.md",
+      "repository": "nanako0129/sepia",
+      "path": "skills/sepia-recreate/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "nanako0129/sepia#skills/sepia-refactor/SKILL.md",
+      "repository": "nanako0129/sepia",
+      "path": "skills/sepia-refactor/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "nanako0129/sepia#skills/sepia-review/SKILL.md",
+      "repository": "nanako0129/sepia",
+      "path": "skills/sepia-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "nanako0129/sepia#skills/sepia-write/SKILL.md",
+      "repository": "nanako0129/sepia",
+      "path": "skills/sepia-write/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "nanako0129/sepia#skills/sepia/SKILL.md",
+      "repository": "nanako0129/sepia",
+      "path": "skills/sepia/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "avdlee/swiftui-agent-skill#.agents/skills/update-swiftui-apis/SKILL.md",
+      "repository": "avdlee/swiftui-agent-skill",
+      "path": ".agents/skills/update-swiftui-apis/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "avdlee/swiftui-agent-skill#skills/swiftui-expert-skill/SKILL.md",
+      "repository": "avdlee/swiftui-agent-skill",
+      "path": "skills/swiftui-expert-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "ljagiello/ctf-skills#ctf-ai-ml/SKILL.md",
+      "repository": "ljagiello/ctf-skills",
+      "path": "ctf-ai-ml/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "ljagiello/ctf-skills#ctf-crypto/SKILL.md",
+      "repository": "ljagiello/ctf-skills",
+      "path": "ctf-crypto/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "ljagiello/ctf-skills#ctf-forensics/SKILL.md",
+      "repository": "ljagiello/ctf-skills",
+      "path": "ctf-forensics/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "ljagiello/ctf-skills#ctf-malware/SKILL.md",
+      "repository": "ljagiello/ctf-skills",
+      "path": "ctf-malware/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "ljagiello/ctf-skills#ctf-misc/SKILL.md",
+      "repository": "ljagiello/ctf-skills",
+      "path": "ctf-misc/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "ljagiello/ctf-skills#ctf-osint/SKILL.md",
+      "repository": "ljagiello/ctf-skills",
+      "path": "ctf-osint/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "ljagiello/ctf-skills#ctf-pwn/SKILL.md",
+      "repository": "ljagiello/ctf-skills",
+      "path": "ctf-pwn/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "ljagiello/ctf-skills#ctf-reverse/SKILL.md",
+      "repository": "ljagiello/ctf-skills",
+      "path": "ctf-reverse/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "ljagiello/ctf-skills#ctf-similar-search/SKILL.md",
+      "repository": "ljagiello/ctf-skills",
+      "path": "ctf-similar-search/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "ljagiello/ctf-skills#ctf-web/SKILL.md",
+      "repository": "ljagiello/ctf-skills",
+      "path": "ctf-web/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "ljagiello/ctf-skills#ctf-writeup/SKILL.md",
+      "repository": "ljagiello/ctf-skills",
+      "path": "ctf-writeup/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "ljagiello/ctf-skills#solve-challenge/SKILL.md",
+      "repository": "ljagiello/ctf-skills",
+      "path": "solve-challenge/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#.agents/skills/cc-sdd-new-agent/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": ".agents/skills/cc-sdd-new-agent/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-debug/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-debug/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-discovery/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-discovery/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-review/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-batch/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-batch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-init/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-init/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-quick/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-quick/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-requirements/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-requirements/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-status/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-status/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-tasks/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-tasks/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering-custom/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering-custom/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-gap/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-gap/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-verify-completion/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-verify-completion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-debug/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-debug/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-discovery/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-discovery/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-review/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-batch/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-batch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-init/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-init/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-quick/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-quick/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-requirements/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-requirements/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-status/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-status/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-tasks/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-tasks/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering-custom/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering-custom/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-gap/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-gap/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-verify-completion/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-verify-completion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-debug/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-debug/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-discovery/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-discovery/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-review/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-batch/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-batch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-init/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-init/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-quick/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-quick/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-requirements/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-requirements/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-status/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-status/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-tasks/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-tasks/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering-custom/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering-custom/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-gap/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-gap/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-verify-completion/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-verify-completion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-debug/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-debug/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-discovery/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-discovery/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-review/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-batch/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-batch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-init/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-init/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-quick/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-quick/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-requirements/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-requirements/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-status/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-status/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-tasks/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-tasks/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-steering-custom/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-steering-custom/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-steering/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-steering/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-gap/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-gap/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-verify-completion/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-verify-completion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-debug/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-debug/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-discovery/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-discovery/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-review/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-batch/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-batch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-init/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-init/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-quick/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-quick/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-requirements/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-requirements/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-status/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-status/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-tasks/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-tasks/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-steering-custom/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-steering-custom/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-steering/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-steering/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-gap/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-gap/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-verify-completion/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-verify-completion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-debug/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-debug/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-discovery/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-discovery/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-review/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-batch/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-batch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-init/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-init/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-quick/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-quick/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-requirements/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-requirements/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-status/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-status/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-tasks/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-tasks/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-steering-custom/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-steering-custom/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-steering/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-steering/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-gap/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-gap/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-verify-completion/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-verify-completion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-debug/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-debug/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-discovery/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-discovery/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-review/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-batch/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-batch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-init/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-init/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-quick/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-quick/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-requirements/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-requirements/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-status/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-status/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-tasks/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-tasks/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-steering-custom/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-steering-custom/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-steering/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-steering/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-gap/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-gap/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-verify-completion/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-verify-completion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-debug/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-debug/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-discovery/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-discovery/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-review/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-batch/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-batch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-init/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-init/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-quick/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-quick/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-requirements/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-requirements/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-status/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-status/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-tasks/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-tasks/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-steering-custom/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-steering-custom/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-steering/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-steering/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-gap/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-gap/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-verify-completion/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-verify-completion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-debug/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-debug/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-discovery/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-discovery/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-review/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-batch/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-batch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-init/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-init/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-quick/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-quick/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-requirements/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-requirements/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-status/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-status/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-tasks/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-tasks/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-steering-custom/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-steering-custom/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-steering/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-steering/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-design/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-gap/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-gap/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-impl/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-impl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-verify-completion/SKILL.md",
+      "repository": "gotalab/cc-sdd",
+      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-verify-completion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/add-webmcp/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/add-webmcp/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/agent-experience/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/agent-experience/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/autobrowse/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/autobrowse/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/browser-to-api/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/browser-to-api/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/browser-trace/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/browser-trace/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/browser-use-to-stagehand/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/browser-use-to-stagehand/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/browser/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/browser/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/company-research/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/company-research/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/competitor-analysis/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/competitor-analysis/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/cookie-sync/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/cookie-sync/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/event-prospecting/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/event-prospecting/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/fetch/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/fetch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/functions/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/functions/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/optimize-agent-prompt/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/optimize-agent-prompt/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/safe-browser/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/safe-browser/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/search/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/search/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/ui-test/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/ui-test/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/verified-eval/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/verified-eval/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "browserbase/skills#skills/webmcp-gen/SKILL.md",
+      "repository": "browserbase/skills",
+      "path": "skills/webmcp-gen/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "nanaism/yomiyasu#skills/yomiyasu/SKILL.md",
+      "repository": "nanaism/yomiyasu",
+      "path": "skills/yomiyasu/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-ops/skills/design-critique/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-ops/skills/design-critique/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-ops/skills/design-debt-audit/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-ops/skills/design-debt-audit/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-ops/skills/design-impact-reporting/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-ops/skills/design-impact-reporting/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-ops/skills/design-qa-checklist/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-ops/skills/design-qa-checklist/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-ops/skills/design-review-process/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-ops/skills/design-review-process/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-ops/skills/design-sprint-plan/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-ops/skills/design-sprint-plan/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-ops/skills/handoff-spec/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-ops/skills/handoff-spec/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-ops/skills/team-workflow/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-ops/skills/team-workflow/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-ops/skills/version-control-strategy/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-ops/skills/version-control-strategy/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/affinity-diagram/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/affinity-diagram/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/behavioural-analytics/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/behavioural-analytics/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/card-sort-analysis/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/card-sort-analysis/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/diary-study-plan/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/diary-study-plan/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/empathy-map/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/empathy-map/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/interview-script/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/interview-script/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/jobs-to-be-done/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/jobs-to-be-done/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/journey-map/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/journey-map/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/qual-quant-triangulation/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/qual-quant-triangulation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/research-repository/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/research-repository/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/summarize-interview/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/summarize-interview/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/survey-design/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/survey-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/usability-test-plan/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/usability-test-plan/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-research/skills/user-persona/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-research/skills/user-persona/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-systems/skills/accessibility-audit/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-systems/skills/accessibility-audit/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-systems/skills/component-spec/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-systems/skills/component-spec/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-systems/skills/design-system-governance/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-systems/skills/design-system-governance/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-systems/skills/design-token/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-systems/skills/design-token/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-systems/skills/documentation-template/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-systems/skills/documentation-template/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-systems/skills/icon-system/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-systems/skills/icon-system/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-systems/skills/localization-design/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-systems/skills/localization-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-systems/skills/motion-system/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-systems/skills/motion-system/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-systems/skills/naming-convention/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-systems/skills/naming-convention/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-systems/skills/pattern-library/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-systems/skills/pattern-library/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#design-systems/skills/theming-system/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "design-systems/skills/theming-system/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/case-study/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "designer-toolkit/skills/case-study/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/design-negotiation/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "designer-toolkit/skills/design-negotiation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/design-rationale/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "designer-toolkit/skills/design-rationale/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/design-system-adoption/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "designer-toolkit/skills/design-system-adoption/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/design-token-audit/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "designer-toolkit/skills/design-token-audit/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/presentation-deck/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "designer-toolkit/skills/presentation-deck/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/ux-writing/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "designer-toolkit/skills/ux-writing/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/animation-principles/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/animation-principles/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/conversational-ux/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/conversational-ux/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/doherty-threshold/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/doherty-threshold/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/error-handling-ux/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/error-handling-ux/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/feedback-patterns/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/feedback-patterns/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/fitts-law/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/fitts-law/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/form-design/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/form-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/gesture-patterns/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/gesture-patterns/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/hicks-law/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/hicks-law/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/interfaces-that-feel/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/interfaces-that-feel/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/jakobs-law/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/jakobs-law/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/loading-states/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/loading-states/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/micro-interaction-spec/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/micro-interaction-spec/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/millers-law/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/millers-law/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/navigation-patterns/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/navigation-patterns/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/onboarding-design/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/onboarding-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/peak-end-rule/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/peak-end-rule/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/search-ux/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/search-ux/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/serial-position-effect/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/serial-position-effect/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/state-machine/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/state-machine/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/teslers-law/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/teslers-law/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#interaction-design/skills/zeigarnik-effect/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "interaction-design/skills/zeigarnik-effect/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/a-b-test-design/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "prototyping-testing/skills/a-b-test-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/accessibility-test-plan/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "prototyping-testing/skills/accessibility-test-plan/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/click-test-plan/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "prototyping-testing/skills/click-test-plan/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/concept-selection/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "prototyping-testing/skills/concept-selection/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/heuristic-evaluation/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "prototyping-testing/skills/heuristic-evaluation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/parallel-concepts/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "prototyping-testing/skills/parallel-concepts/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/prototype-strategy/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "prototyping-testing/skills/prototype-strategy/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/test-scenario/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "prototyping-testing/skills/test-scenario/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/user-flow-diagram/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "prototyping-testing/skills/user-flow-diagram/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/wireframe-spec/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "prototyping-testing/skills/wireframe-spec/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/aesthetic-usability/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/aesthetic-usability/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/color-system/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/color-system/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/dark-mode-design/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/dark-mode-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/data-visualization/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/data-visualization/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/illustration-style/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/illustration-style/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/law-of-closure/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/law-of-closure/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/law-of-common-region/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/law-of-common-region/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/law-of-continuity/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/law-of-continuity/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/law-of-figure-ground/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/law-of-figure-ground/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/law-of-proximity/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/law-of-proximity/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/law-of-similarity/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/law-of-similarity/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/layout-grid/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/layout-grid/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/platform-conventions/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/platform-conventions/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/readable-measure/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/readable-measure/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/responsive-design/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/responsive-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/spacing-system/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/spacing-system/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/typography-scale/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/typography-scale/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/visual-hierarchy/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/visual-hierarchy/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ui-design/skills/von-restorff-effect/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ui-design/skills/von-restorff-effect/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/business-design/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ux-strategy/skills/business-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/competitive-analysis/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ux-strategy/skills/competitive-analysis/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/content-strategy/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ux-strategy/skills/content-strategy/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/design-brief/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ux-strategy/skills/design-brief/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/design-principles/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ux-strategy/skills/design-principles/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/experience-map/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ux-strategy/skills/experience-map/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/information-architecture/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ux-strategy/skills/information-architecture/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/metrics-definition/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ux-strategy/skills/metrics-definition/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/north-star-vision/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ux-strategy/skills/north-star-vision/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/opportunity-framework/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ux-strategy/skills/opportunity-framework/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/service-blueprint/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ux-strategy/skills/service-blueprint/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/stakeholder-alignment/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "ux-strategy/skills/stakeholder-alignment/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-affordance/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "visual-critique/skills/critique-affordance/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-brand-consistency/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "visual-critique/skills/critique-brand-consistency/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-color/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "visual-critique/skills/critique-color/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-composition/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "visual-critique/skills/critique-composition/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-information-density/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "visual-critique/skills/critique-information-density/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-typography/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "visual-critique/skills/critique-typography/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-visual-hierarchy/SKILL.md",
+      "repository": "owl-listener/designer-skills",
+      "path": "visual-critique/skills/critique-visual-hierarchy/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-06T06:37:28.206Z"
+    },
+    {
+      "skillKey": "bangtutorial/bang-motion#SKILL.md",
+      "repository": "bangtutorial/bang-motion",
       "path": "SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "t3dotgg/tstack#skills/babysit-pr/SKILL.md",
-      "repository": "t3dotgg/tstack",
-      "path": "skills/babysit-pr/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "t3dotgg/tstack#skills/council/SKILL.md",
-      "repository": "t3dotgg/tstack",
-      "path": "skills/council/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "t3dotgg/tstack#skills/file-pr/SKILL.md",
-      "repository": "t3dotgg/tstack",
-      "path": "skills/file-pr/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "t3dotgg/tstack#skills/full-send/SKILL.md",
-      "repository": "t3dotgg/tstack",
-      "path": "skills/full-send/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "t3dotgg/tstack#skills/full-stop/SKILL.md",
-      "repository": "t3dotgg/tstack",
-      "path": "skills/full-stop/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "t3dotgg/tstack#skills/leaving-pr-comments/SKILL.md",
-      "repository": "t3dotgg/tstack",
-      "path": "skills/leaving-pr-comments/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "t3dotgg/tstack#skills/modernize/SKILL.md",
-      "repository": "t3dotgg/tstack",
-      "path": "skills/modernize/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "t3dotgg/tstack#skills/sol-loop/SKILL.md",
-      "repository": "t3dotgg/tstack",
-      "path": "skills/sol-loop/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "t3dotgg/tstack#skills/takeover/SKILL.md",
-      "repository": "t3dotgg/tstack",
-      "path": "skills/takeover/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "jakubkrehel/make-interfaces-feel-better#skills/make-interfaces-feel-better/SKILL.md",
-      "repository": "jakubkrehel/make-interfaces-feel-better",
-      "path": "skills/make-interfaces-feel-better/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "jangviktor-web/nihaixia#SKILL.md",
-      "repository": "jangviktor-web/nihaixia",
-      "path": "SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills-backup/computer-use-2026-11-23/skills/browser-harness/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills-backup/computer-use-2026-11-23/skills/browser-harness/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills-backup/computer-use-2026-11-23/skills/browser-use/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills-backup/computer-use-2026-11-23/skills/browser-use/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills-backup/computer-use-2026-11-23/skills/codex-computer-use/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills-backup/computer-use-2026-11-23/skills/codex-computer-use/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills-backup/computer-use-2026-11-23/skills/codex-cu/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills-backup/computer-use-2026-11-23/skills/codex-cu/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills-backup/computer-use-2026-11-23/skills/cua-driver/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills-backup/computer-use-2026-11-23/skills/cua-driver/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/4x4/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/4x4/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/adr-verbatim/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/adr-verbatim/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/anti-sleep/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/anti-sleep/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/ask-then-build/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/ask-then-build/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/bb-cli/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/bb-cli/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/bb-plugins/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/bb-plugins/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/before-building/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/before-building/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/better-prompt/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/better-prompt/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/boat/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/boat/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/cmux/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/cmux/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/codex-subagent/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/codex-subagent/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/decisions/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/decisions/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/deep-research/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/deep-research/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/deep-scrape/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/deep-scrape/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/deepapi/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/deepapi/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/designs/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/designs/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/domain-checker/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/domain-checker/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/effective-agent-skills/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/effective-agent-skills/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/fable-review/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/fable-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/fable-safe-prompt/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/fable-safe-prompt/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/file-tree/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/file-tree/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/fireflies-transcript/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/fireflies-transcript/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/gemini-review/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/gemini-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/git-worktree/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/git-worktree/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/github-outside-sandbox/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/github-outside-sandbox/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/global-agent-guardrails/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/global-agent-guardrails/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/goal-loop/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/goal-loop/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/gpt-review/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/gpt-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/handoff/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/handoff/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/herdr/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/herdr/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/image-prompt/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/image-prompt/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/keep-track/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/keep-track/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/kimi-review/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/kimi-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/larp-detector/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/larp-detector/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/muse-review/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/muse-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/nagent/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/nagent/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/occams-razor/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/occams-razor/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/openrouter/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/openrouter/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/persistent-localhost/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/persistent-localhost/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/prompt-for-others/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/prompt-for-others/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/read-all-adrs/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/read-all-adrs/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/remind/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/remind/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/rename-process/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/rename-process/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/rename/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/rename/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/repo-sync/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/repo-sync/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/risky-changes/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/risky-changes/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/self-archive/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/self-archive/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/setup-help/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/setup-help/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/state/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/state/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/stop-overthinking/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/stop-overthinking/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/total-review/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/total-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "davidondrej/skills#skills/varied-search/SKILL.md",
-      "repository": "davidondrej/skills",
-      "path": "skills/varied-search/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "plannotator/effective-html#skills/big-pics-little-words/SKILL.md",
-      "repository": "plannotator/effective-html",
-      "path": "skills/big-pics-little-words/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "plannotator/effective-html#skills/design-artifact/SKILL.md",
-      "repository": "plannotator/effective-html",
-      "path": "skills/design-artifact/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "plannotator/effective-html#skills/html-diagram/SKILL.md",
-      "repository": "plannotator/effective-html",
-      "path": "skills/html-diagram/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "plannotator/effective-html#skills/html-plan/SKILL.md",
-      "repository": "plannotator/effective-html",
-      "path": "skills/html-plan/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "plannotator/effective-html#skills/html-prototype/SKILL.md",
-      "repository": "plannotator/effective-html",
-      "path": "skills/html-prototype/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "plannotator/effective-html#skills/html-wireframe/SKILL.md",
-      "repository": "plannotator/effective-html",
-      "path": "skills/html-wireframe/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "plannotator/effective-html#skills/html/SKILL.md",
-      "repository": "plannotator/effective-html",
-      "path": "skills/html/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "plannotator/effective-html#skills/one-pager/SKILL.md",
-      "repository": "plannotator/effective-html",
-      "path": "skills/one-pager/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/boltz2-nim/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/boltz2-nim/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/codonfm-embed/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/codonfm-embed/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/codonfm-finetune/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/codonfm-finetune/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/codonfm-score/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/codonfm-score/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/codonfm-setup/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/codonfm-setup/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/complexa-binder-design/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/complexa-binder-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/complexa-design/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/complexa-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/complexa-evaluate-pdbs/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/complexa-evaluate-pdbs/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/complexa-setup/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/complexa-setup/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/complexa-sweep/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/complexa-sweep/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/complexa-target/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/complexa-target/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/cuequivariance-jax/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/cuequivariance-jax/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/cuequivariance-torch/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/cuequivariance-torch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/cuequivariance/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/cuequivariance/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/cupotential-benchmark/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/cupotential-benchmark/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/cupotential-custom-potentials/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/cupotential-custom-potentials/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/cupotential-install/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/cupotential-install/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/cupotential-openmm/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/cupotential-openmm/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/cupotential-validate/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/cupotential-validate/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/diffdock-nim/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/diffdock-nim/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/drug-discovery-pipeline/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/drug-discovery-pipeline/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/evo2-nim/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/evo2-nim/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/genmol-nim/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/genmol-nim/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/genomics-workflow-acceleration/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/genomics-workflow-acceleration/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/kermt-add-cmim-pretrain/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/kermt-add-cmim-pretrain/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/kermt-continue-pretrain/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/kermt-continue-pretrain/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/kermt-embed/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/kermt-embed/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/kermt-finetune/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/kermt-finetune/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/kermt-infer/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/kermt-infer/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/kermt-monitor/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/kermt-monitor/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/kermt-pretrain-scratch/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/kermt-pretrain-scratch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/kermt-setup/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/kermt-setup/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/molmim-nim/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/molmim-nim/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/msa-search-nim/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/msa-search-nim/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/msa-structure-prediction-pipeline/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/msa-structure-prediction-pipeline/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/nvmolkit-usage/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/nvmolkit-usage/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/openfold2-nim/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/openfold2-nim/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/openfold3-nim/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/openfold3-nim/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/parabricks/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/parabricks/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/protein-binder-design/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/protein-binder-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/proteinmpnn-nim/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/proteinmpnn-nim/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/rfd4-proteina-nim/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/rfd4-proteina-nim/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-bionemo/skills/rfdiffusion-nim/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-bionemo/skills/rfdiffusion-nim/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-aes-gcm/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-aes-gcm/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-argp/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-argp/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-argus/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-argus/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-bare-metal-deployment/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-bare-metal-deployment/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-bench/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-bench/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-bf3-deployment/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-bf3-deployment/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-bf4-deployment/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-bf4-deployment/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-caps/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-caps/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-comch/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-comch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-comm-channel-admin/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-comm-channel-admin/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-common/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-common/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-compress/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-compress/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-container-deployment/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-container-deployment/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-debug/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-debug/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-devemu/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-devemu/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-dma/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-dma/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-dms/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-dms/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-dpa/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-dpa/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-dpdk-bridge/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-dpdk-bridge/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-dts/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-dts/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-erasure-coding/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-erasure-coding/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-eth/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-eth/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-firefly/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-firefly/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-flow-tune/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-flow-tune/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-flow/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-flow/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-gpunetio/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-gpunetio/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-hardware-safety/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-hardware-safety/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-mgmt/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-mgmt/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-ngauge/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-ngauge/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-pcc-counters/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-pcc-counters/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-pcc/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-pcc/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-perftest/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-perftest/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-pipeline-language-developer-tools/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-pipeline-language-developer-tools/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-programming-guide/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-programming-guide/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-public-knowledge-map/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-public-knowledge-map/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-rdma/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-rdma/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-rmax/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-rmax/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-setup/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-setup/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-sha-offload-engine/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-sha-offload-engine/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-sha/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-sha/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-socket-relay/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-socket-relay/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-spcx-cc/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-spcx-cc/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-sta/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-sta/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-structured-tools-contract/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-structured-tools-contract/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-telemetry-exporter/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-telemetry-exporter/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-telemetry-traceback-application/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-telemetry-traceback-application/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-telemetry-utils/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-telemetry-utils/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-telemetry/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-telemetry/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-upgrade/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-upgrade/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-urom-svc/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-urom-svc/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-urom/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-urom/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-verbs/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-verbs/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-doca/skills/doca-version/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-doca/skills/doca-version/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-nvflare/skills/nvflare-autofl-report/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-nvflare/skills/nvflare-autofl-report/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-nvflare/skills/nvflare-autofl/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-nvflare/skills/nvflare-autofl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-nvflare/skills/nvflare-convert-huggingface/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-nvflare/skills/nvflare-convert-huggingface/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-nvflare/skills/nvflare-convert-lightning/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-nvflare/skills/nvflare-convert-lightning/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-nvflare/skills/nvflare-convert-pytorch/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-nvflare/skills/nvflare-convert-pytorch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-nvflare/skills/nvflare-diagnose-job/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-nvflare/skills/nvflare-diagnose-job/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-nvflare/skills/nvflare-fed-stats/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-nvflare/skills/nvflare-fed-stats/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-nvflare/skills/nvflare-orient/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-nvflare/skills/nvflare-orient/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-nvflare/skills/nvflare-shared/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-nvflare/skills/nvflare-shared/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-skills/skills/nvidia-skill-finder/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-skills/skills/nvidia-skill-finder/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/paidf-cosmos-predict/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/paidf-cosmos-predict/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-analyze-changenet-rca/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-analyze-changenet-rca/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-analyze-detection-kpi/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-analyze-detection-kpi/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-analyze-gaps-od-map/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-analyze-gaps-od-map/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-analyze-gaps-visual-changenet/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-analyze-gaps-visual-changenet/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-analyze-gaps-vlm-bcq/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-analyze-gaps-vlm-bcq/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-artifacts/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-artifacts/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-convert-dataset-format/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-convert-dataset-format/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-data-io/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-data-io/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-finetune-anomalygennext/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-finetune-anomalygennext/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-finetune-clip/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-finetune-clip/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-embed/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-embed/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-finetune-huggingface-model/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-finetune-huggingface-model/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-finetune-kumo-anomaly/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-finetune-kumo-anomaly/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-finetune-kumo-forecast/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-finetune-kumo-forecast/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-finetune-video-clip/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-finetune-video-clip/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-generate-anomalies/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-generate-anomalies/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-generate-image-embeddings/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-generate-image-embeddings/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-generate-image-grounding/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-generate-image-grounding/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-generate-od-defects/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-generate-od-defects/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-generate-referring-expressions/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-generate-referring-expressions/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-generate-video-reasoning-annotations/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-generate-video-reasoning-annotations/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-launch-workflow/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-launch-workflow/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-list-capabilities/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-list-capabilities/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-mine-aoi-images/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-mine-aoi-images/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-mine-nearest-neighbors/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-mine-nearest-neighbors/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-mine-od-images/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-mine-od-images/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-port-huggingface-model/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-port-huggingface-model/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-prepare-anomalygennext-inputs/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-prepare-anomalygennext-inputs/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-route-visual-changenet-samples/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-route-visual-changenet-samples/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-automl-deft-pipeline/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-automl-deft-pipeline/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-automl/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-automl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi-cosmos3/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi-cosmos3/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-deft-cr-its-mining/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-cr-its-mining/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-deft-object-detection/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-object-detection/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-deft-od-aoi/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-od-aoi/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-deft-pas/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-pas/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-dinov3-ssl-deft/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-dinov3-ssl-deft/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-inference-service/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-inference-service/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-on-brev/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-on-brev/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-on-docker/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-on-docker/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-on-slurm/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-on-slurm/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-run-on-virtualenv/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-run-on-virtualenv/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-setup-nvidia-gpu-host/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-setup-nvidia-gpu-host/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-setup/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-setup/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-token-efficient-execution/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-token-efficient-execution/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-action-recognition/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-action-recognition/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-bevfusion/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-bevfusion/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-centerpose/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-centerpose/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-codetr/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-codetr/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-deformable-detr/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-deformable-detr/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-dino/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-dino/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-dinov3/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-dinov3/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-fast-foundation-stereo/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-fast-foundation-stereo/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-grounding-dino/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-grounding-dino/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-image-classification/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-image-classification/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-mask-auto-encoder/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-mask-auto-encoder/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-mask-auto-label/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-mask-auto-label/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-mask-grounding-dino/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-mask-grounding-dino/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-mask2former/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-mask2former/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-metric-learning-recognition/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-metric-learning-recognition/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-nvdinov2/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-nvdinov2/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-nvpanoptix3d/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-nvpanoptix3d/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-ocdnet/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-ocdnet/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-ocrnet/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-ocrnet/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-oneformer/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-oneformer/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-optical-inspection/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-optical-inspection/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-pointpillars/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-pointpillars/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "nvidia/skills#plugins/nvidia-tao-toolkit/skills/tao-train-pose-classification/SKILL.md",
-      "repository": "nvidia/skills",
-      "path": "plugins/nvidia-tao-toolkit/skills/tao-train-pose-classification/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo-experiments/skills/expo-mascot/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo-experiments/skills/expo-mascot/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo-experiments/skills/expo-migrate-module/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo-experiments/skills/expo-migrate-module/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/eas-app-stores/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/eas-app-stores/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/eas-hosting/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/eas-hosting/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/eas-observe/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/eas-observe/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/eas-simulator/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/eas-simulator/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/eas-update-insights/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/eas-update-insights/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/eas-update/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/eas-update/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/eas-workflows/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/eas-workflows/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-animation/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-animation/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-app-clip/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-app-clip/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-brownfield/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-brownfield/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-data-fetching/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-data-fetching/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-design-system/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-design-system/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-dev-client/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-dev-client/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-dom/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-dom/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-examples/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-examples/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-module/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-module/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-native-ui/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-native-ui/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-overview/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-overview/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-project-structure/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-project-structure/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-router/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-router/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-ui/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-ui/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-upgrade/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-upgrade/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
-    },
-    {
-      "skillKey": "expo/skills#plugins/expo/skills/expo-web-to-native/SKILL.md",
-      "repository": "expo/skills",
-      "path": "plugins/expo/skills/expo-web-to-native/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-03T19:41:10.054Z"
+      "at": "2026-12-06T06:37:28.206Z"
     }
   ],
   "removed": [],
@@ -2325,6 +2501,14 @@
   "research_candidates": [],
   "captured_sources": [
     {
+      "skillKey": "designed-by-ai/skills#skills/design-mobile-apps/SKILL.md",
+      "name": "design-mobile-apps",
+      "repository": "designed-by-ai/skills",
+      "path": "skills/design-mobile-apps/SKILL.md",
+      "existingPage": false,
+      "captureAction": "new-source"
+    },
+    {
       "skillKey": "vercel-labs/skills#skills/find-skills/SKILL.md",
       "name": "find-skills",
       "repository": "vercel-labs/skills",
@@ -2337,14 +2521,6 @@
       "name": "technical-writer",
       "repository": "vercel-labs/agent-browser",
       "path": ".agents/skills/technical-writer/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "vercel-labs/agent-browser#skill-data/agentcore/SKILL.md",
-      "name": "agentcore",
-      "repository": "vercel-labs/agent-browser",
-      "path": "skill-data/agentcore/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
@@ -2656,12 +2832,12 @@
   "errors": [],
   "publication": {
     "status": "published",
-    "releaseId": "20261203T194330Z",
-    "publishedAt": "2026-12-03T20:25:35.918Z",
+    "releaseId": "20261206T064049Z",
+    "publishedAt": "2026-12-06T07:23:38.323Z",
     "reason": "网站完整发布、代理缓存和公网核验成功。",
-    "collectionStartedAt": "2026-12-03T19:41:10.054Z",
-    "releaseManifest": "output/deploy/20261203T194330Z/site-files.sha256",
-    "manifestSha256": "7543e447978b8186090d3c5e3435def0943696ae0079232a88f9059749dcbdf3",
-    "verifiedFiles": 4374
+    "collectionStartedAt": "2026-12-06T06:37:28.206Z",
+    "releaseManifest": "output/deploy/20261206T064049Z/site-files.sha256",
+    "manifestSha256": "bd614e8771fafbb105e74f21b2ec0c33488a4d914b87759e48ec440e612ee45f",
+    "verifiedFiles": 4375
   }
 }
