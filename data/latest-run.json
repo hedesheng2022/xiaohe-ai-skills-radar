@@ -1,60 +1,52 @@
 {
-  "snapshot_at": "2026-12-06T06:37:28.206Z",
+  "snapshot_at": "2026-12-07T05:07:25.254Z",
   "report_matches_snapshot": true,
-  "started_at": "2026-12-06T06:37:28.206Z",
-  "finished_at": "2026-12-06T06:38:13.505Z",
-  "collection_status": "success",
+  "started_at": "2026-12-07T05:07:25.254Z",
+  "finished_at": "2026-12-07T05:08:06.401Z",
+  "collection_status": "partial",
   "collection": {
     "repositoriesChecked": 12,
-    "documentsConsidered": 349,
-    "documentsRead": 42,
+    "documentsConsidered": 239,
+    "documentsRead": 41,
     "quotaSkippedBeforeFetch": 0,
-    "observationSkippedBeforeFetch": 307,
-    "exceptionalAdmitted": 1,
-    "admitted": 1,
-    "updated": 34,
-    "rejected": 308,
-    "failed": 0,
+    "observationSkippedBeforeFetch": 198,
+    "exceptionalAdmitted": 0,
+    "admitted": 0,
+    "updated": 35,
+    "rejected": 198,
+    "failed": 2,
     "sourceRecordsCaptured": 41,
     "validSourceDocuments": 41,
     "mergedSourceCopies": 6,
     "researchCandidates": 0,
-    "sourceRecordsFirstCapturedToday": 1,
-    "sourceRecordsFirstCapturedThisRun": 1,
-    "newSourcesAdmittedToday": 1,
-    "newlyAdmittedThisRun": 1,
+    "sourceRecordsFirstCapturedToday": 0,
+    "sourceRecordsFirstCapturedThisRun": 0,
+    "newSourcesAdmittedToday": 0,
+    "newlyAdmittedThisRun": 0,
     "githubApiRequests": 38,
     "reviewRequired": 0
   },
   "admission": {
     "sourceRecordsCaptured": 41,
-    "publicPrimarySources": 3886,
+    "publicPrimarySources": 3885,
     "mergedSourceCopies": 291,
     "researchCandidates": 4,
     "existingPagesPreserved": 4064,
-    "existingPagesEnriched": 34,
-    "publicPageAdditions": 1,
-    "publicCatalogCount": 4065,
-    "rejectedReads": 1,
+    "existingPagesEnriched": 35,
+    "publicPageAdditions": 0,
+    "publicCatalogCount": 4064,
+    "rejectedReads": 0,
     "quotaSkippedBeforeFetch": 0,
-    "documentsConsidered": 349,
+    "documentsConsidered": 239,
     "note": "采集来源、唯一主来源与新增独立页面分别计数；额度跳过不计为正文读取或格式拒绝。副本保留证据，内部自动化待研究。"
   },
   "catalog": {
     "previous": 4064,
-    "current": 4065,
+    "current": 4064,
     "target": 3000,
     "maximum": 6000
   },
-  "admitted": [
-    {
-      "skillKey": "designed-by-ai/skills#skills/design-mobile-apps/SKILL.md",
-      "name": "design-mobile-apps",
-      "repository": "designed-by-ai/skills",
-      "path": "skills/design-mobile-apps/SKILL.md",
-      "existingPage": false
-    }
-  ],
+  "admitted": [],
   "updated": [
     {
       "skillKey": "vercel-labs/skills#skills/find-skills/SKILL.md",
@@ -68,6 +60,13 @@
       "name": "technical-writer",
       "repository": "vercel-labs/agent-browser",
       "path": ".agents/skills/technical-writer/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "vercel-labs/agent-browser#skill-data/agentcore/SKILL.md",
+      "name": "agentcore",
+      "repository": "vercel-labs/agent-browser",
+      "path": "skill-data/agentcore/SKILL.md",
       "existingPage": true
     },
     {
@@ -297,2160 +296,1390 @@
   ],
   "rejected": [
     {
-      "skillKey": "vercel-labs/agent-browser#skill-data/agentcore/SKILL.md",
-      "repository": "vercel-labs/agent-browser",
-      "path": "skill-data/agentcore/SKILL.md",
-      "reason": "fetch failed",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
       "skillKey": "vercel-labs/agent-browser#skill-data/poppy/SKILL.md",
       "repository": "vercel-labs/agent-browser",
       "path": "skill-data/poppy/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
+      "at": "2026-12-07T05:07:25.254Z"
     },
     {
-      "skillKey": "nanako0129/sepia#skills/sepia-hemingway/SKILL.md",
-      "repository": "nanako0129/sepia",
-      "path": "skills/sepia-hemingway/SKILL.md",
+      "skillKey": "designed-by-ai/skills#skills/design-mobile-apps/SKILL.md",
+      "repository": "designed-by-ai/skills",
+      "path": "skills/design-mobile-apps/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
+      "at": "2026-12-07T05:07:25.254Z"
     },
     {
-      "skillKey": "nanako0129/sepia#skills/sepia-recreate/SKILL.md",
-      "repository": "nanako0129/sepia",
-      "path": "skills/sepia-recreate/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "nanako0129/sepia#skills/sepia-refactor/SKILL.md",
-      "repository": "nanako0129/sepia",
-      "path": "skills/sepia-refactor/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "nanako0129/sepia#skills/sepia-review/SKILL.md",
-      "repository": "nanako0129/sepia",
-      "path": "skills/sepia-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "nanako0129/sepia#skills/sepia-write/SKILL.md",
-      "repository": "nanako0129/sepia",
-      "path": "skills/sepia-write/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "nanako0129/sepia#skills/sepia/SKILL.md",
-      "repository": "nanako0129/sepia",
-      "path": "skills/sepia/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "avdlee/swiftui-agent-skill#.agents/skills/update-swiftui-apis/SKILL.md",
-      "repository": "avdlee/swiftui-agent-skill",
-      "path": ".agents/skills/update-swiftui-apis/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "avdlee/swiftui-agent-skill#skills/swiftui-expert-skill/SKILL.md",
-      "repository": "avdlee/swiftui-agent-skill",
-      "path": "skills/swiftui-expert-skill/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "ljagiello/ctf-skills#ctf-ai-ml/SKILL.md",
-      "repository": "ljagiello/ctf-skills",
-      "path": "ctf-ai-ml/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "ljagiello/ctf-skills#ctf-crypto/SKILL.md",
-      "repository": "ljagiello/ctf-skills",
-      "path": "ctf-crypto/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "ljagiello/ctf-skills#ctf-forensics/SKILL.md",
-      "repository": "ljagiello/ctf-skills",
-      "path": "ctf-forensics/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "ljagiello/ctf-skills#ctf-malware/SKILL.md",
-      "repository": "ljagiello/ctf-skills",
-      "path": "ctf-malware/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "ljagiello/ctf-skills#ctf-misc/SKILL.md",
-      "repository": "ljagiello/ctf-skills",
-      "path": "ctf-misc/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "ljagiello/ctf-skills#ctf-osint/SKILL.md",
-      "repository": "ljagiello/ctf-skills",
-      "path": "ctf-osint/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "ljagiello/ctf-skills#ctf-pwn/SKILL.md",
-      "repository": "ljagiello/ctf-skills",
-      "path": "ctf-pwn/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "ljagiello/ctf-skills#ctf-reverse/SKILL.md",
-      "repository": "ljagiello/ctf-skills",
-      "path": "ctf-reverse/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "ljagiello/ctf-skills#ctf-similar-search/SKILL.md",
-      "repository": "ljagiello/ctf-skills",
-      "path": "ctf-similar-search/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "ljagiello/ctf-skills#ctf-web/SKILL.md",
-      "repository": "ljagiello/ctf-skills",
-      "path": "ctf-web/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "ljagiello/ctf-skills#ctf-writeup/SKILL.md",
-      "repository": "ljagiello/ctf-skills",
-      "path": "ctf-writeup/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "ljagiello/ctf-skills#solve-challenge/SKILL.md",
-      "repository": "ljagiello/ctf-skills",
-      "path": "solve-challenge/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#.agents/skills/cc-sdd-new-agent/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": ".agents/skills/cc-sdd-new-agent/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-debug/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-debug/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-discovery/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-discovery/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-review/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-batch/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-batch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-init/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-init/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-quick/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-quick/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-requirements/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-requirements/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-status/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-status/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-tasks/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-tasks/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering-custom/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering-custom/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-gap/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-gap/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-verify-completion/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-verify-completion/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-debug/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-debug/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-discovery/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-discovery/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-review/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-batch/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-batch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-init/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-init/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-quick/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-quick/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-requirements/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-requirements/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-status/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-status/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-tasks/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-tasks/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering-custom/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering-custom/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-gap/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-gap/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-verify-completion/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-verify-completion/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-debug/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-debug/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-discovery/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-discovery/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-review/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-batch/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-batch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-init/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-init/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-quick/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-quick/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-requirements/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-requirements/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-status/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-status/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-tasks/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-tasks/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering-custom/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering-custom/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-gap/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-gap/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/codex-skills/skills/kiro-verify-completion/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-verify-completion/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-debug/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-debug/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-discovery/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-discovery/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-review/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-batch/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-batch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-init/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-init/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-quick/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-quick/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-requirements/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-requirements/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-status/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-status/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-tasks/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-tasks/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-steering-custom/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-steering-custom/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-steering/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-steering/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-gap/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-gap/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-verify-completion/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-verify-completion/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-debug/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-debug/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-discovery/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-discovery/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-review/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-batch/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-batch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-init/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-init/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-quick/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-quick/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-requirements/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-requirements/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-status/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-status/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-tasks/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-tasks/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-steering-custom/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-steering-custom/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-steering/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-steering/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-gap/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-gap/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/devin-skills/skills/kiro-verify-completion/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/devin-skills/skills/kiro-verify-completion/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-debug/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-debug/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-discovery/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-discovery/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-review/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-batch/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-batch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-init/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-init/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-quick/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-quick/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-requirements/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-requirements/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-status/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-status/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-tasks/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-tasks/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-steering-custom/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-steering-custom/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-steering/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-steering/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-gap/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-gap/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-verify-completion/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-verify-completion/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-debug/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-debug/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-discovery/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-discovery/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-review/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-batch/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-batch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-init/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-init/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-quick/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-quick/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-requirements/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-requirements/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-status/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-status/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-tasks/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-tasks/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-steering-custom/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-steering-custom/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-steering/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-steering/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-gap/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-gap/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-verify-completion/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-verify-completion/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-debug/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-debug/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-discovery/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-discovery/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-review/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-batch/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-batch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-init/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-init/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-quick/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-quick/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-requirements/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-requirements/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-status/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-status/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-tasks/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-tasks/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-steering-custom/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-steering-custom/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-steering/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-steering/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-gap/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-gap/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-verify-completion/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-verify-completion/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-debug/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-debug/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-discovery/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-discovery/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-review/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-review/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-batch/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-batch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-init/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-init/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-quick/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-quick/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-requirements/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-requirements/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-status/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-status/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-tasks/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-tasks/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-steering-custom/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-steering-custom/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-steering/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-steering/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-design/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-gap/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-gap/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-impl/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-impl/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "gotalab/cc-sdd#tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-verify-completion/SKILL.md",
-      "repository": "gotalab/cc-sdd",
-      "path": "tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-verify-completion/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/add-webmcp/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/add-webmcp/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/agent-experience/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/agent-experience/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/autobrowse/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/autobrowse/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/browser-to-api/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/browser-to-api/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/browser-trace/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/browser-trace/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/browser-use-to-stagehand/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/browser-use-to-stagehand/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/browser/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/browser/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/company-research/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/company-research/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/competitor-analysis/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/competitor-analysis/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/cookie-sync/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/cookie-sync/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/event-prospecting/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/event-prospecting/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/fetch/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/fetch/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/functions/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/functions/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/optimize-agent-prompt/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/optimize-agent-prompt/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/safe-browser/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/safe-browser/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/search/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/search/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/ui-test/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/ui-test/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/verified-eval/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/verified-eval/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "browserbase/skills#skills/webmcp-gen/SKILL.md",
-      "repository": "browserbase/skills",
-      "path": "skills/webmcp-gen/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "nanaism/yomiyasu#skills/yomiyasu/SKILL.md",
-      "repository": "nanaism/yomiyasu",
-      "path": "skills/yomiyasu/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-ops/skills/design-critique/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-ops/skills/design-critique/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-ops/skills/design-debt-audit/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-ops/skills/design-debt-audit/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-ops/skills/design-impact-reporting/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-ops/skills/design-impact-reporting/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-ops/skills/design-qa-checklist/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-ops/skills/design-qa-checklist/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-ops/skills/design-review-process/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-ops/skills/design-review-process/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-ops/skills/design-sprint-plan/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-ops/skills/design-sprint-plan/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-ops/skills/handoff-spec/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-ops/skills/handoff-spec/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-ops/skills/team-workflow/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-ops/skills/team-workflow/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-ops/skills/version-control-strategy/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-ops/skills/version-control-strategy/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/affinity-diagram/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/affinity-diagram/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/behavioural-analytics/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/behavioural-analytics/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/card-sort-analysis/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/card-sort-analysis/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/diary-study-plan/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/diary-study-plan/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/empathy-map/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/empathy-map/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/interview-script/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/interview-script/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/jobs-to-be-done/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/jobs-to-be-done/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/journey-map/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/journey-map/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/qual-quant-triangulation/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/qual-quant-triangulation/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/research-repository/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/research-repository/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/summarize-interview/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/summarize-interview/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/survey-design/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/survey-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/usability-test-plan/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/usability-test-plan/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-research/skills/user-persona/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-research/skills/user-persona/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-systems/skills/accessibility-audit/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-systems/skills/accessibility-audit/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-systems/skills/component-spec/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-systems/skills/component-spec/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-systems/skills/design-system-governance/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-systems/skills/design-system-governance/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-systems/skills/design-token/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-systems/skills/design-token/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-systems/skills/documentation-template/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-systems/skills/documentation-template/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-systems/skills/icon-system/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-systems/skills/icon-system/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-systems/skills/localization-design/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-systems/skills/localization-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-systems/skills/motion-system/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-systems/skills/motion-system/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-systems/skills/naming-convention/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-systems/skills/naming-convention/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-systems/skills/pattern-library/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-systems/skills/pattern-library/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#design-systems/skills/theming-system/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "design-systems/skills/theming-system/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/case-study/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "designer-toolkit/skills/case-study/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/design-negotiation/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "designer-toolkit/skills/design-negotiation/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/design-rationale/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "designer-toolkit/skills/design-rationale/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/design-system-adoption/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "designer-toolkit/skills/design-system-adoption/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/design-token-audit/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "designer-toolkit/skills/design-token-audit/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/presentation-deck/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "designer-toolkit/skills/presentation-deck/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#designer-toolkit/skills/ux-writing/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "designer-toolkit/skills/ux-writing/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/animation-principles/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/animation-principles/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/conversational-ux/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/conversational-ux/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/doherty-threshold/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/doherty-threshold/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/error-handling-ux/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/error-handling-ux/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/feedback-patterns/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/feedback-patterns/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/fitts-law/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/fitts-law/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/form-design/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/form-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/gesture-patterns/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/gesture-patterns/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/hicks-law/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/hicks-law/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/interfaces-that-feel/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/interfaces-that-feel/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/jakobs-law/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/jakobs-law/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/loading-states/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/loading-states/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/micro-interaction-spec/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/micro-interaction-spec/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/millers-law/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/millers-law/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/navigation-patterns/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/navigation-patterns/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/onboarding-design/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/onboarding-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/peak-end-rule/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/peak-end-rule/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/search-ux/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/search-ux/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/serial-position-effect/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/serial-position-effect/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/state-machine/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/state-machine/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/teslers-law/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/teslers-law/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#interaction-design/skills/zeigarnik-effect/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "interaction-design/skills/zeigarnik-effect/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/a-b-test-design/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "prototyping-testing/skills/a-b-test-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/accessibility-test-plan/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "prototyping-testing/skills/accessibility-test-plan/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/click-test-plan/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "prototyping-testing/skills/click-test-plan/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/concept-selection/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "prototyping-testing/skills/concept-selection/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/heuristic-evaluation/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "prototyping-testing/skills/heuristic-evaluation/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/parallel-concepts/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "prototyping-testing/skills/parallel-concepts/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/prototype-strategy/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "prototyping-testing/skills/prototype-strategy/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/test-scenario/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "prototyping-testing/skills/test-scenario/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/user-flow-diagram/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "prototyping-testing/skills/user-flow-diagram/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#prototyping-testing/skills/wireframe-spec/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "prototyping-testing/skills/wireframe-spec/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/aesthetic-usability/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/aesthetic-usability/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/color-system/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/color-system/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/dark-mode-design/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/dark-mode-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/data-visualization/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/data-visualization/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/illustration-style/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/illustration-style/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/law-of-closure/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/law-of-closure/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/law-of-common-region/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/law-of-common-region/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/law-of-continuity/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/law-of-continuity/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/law-of-figure-ground/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/law-of-figure-ground/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/law-of-proximity/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/law-of-proximity/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/law-of-similarity/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/law-of-similarity/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/layout-grid/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/layout-grid/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/platform-conventions/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/platform-conventions/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/readable-measure/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/readable-measure/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/responsive-design/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/responsive-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/spacing-system/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/spacing-system/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/typography-scale/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/typography-scale/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/visual-hierarchy/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/visual-hierarchy/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ui-design/skills/von-restorff-effect/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ui-design/skills/von-restorff-effect/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/business-design/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ux-strategy/skills/business-design/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/competitive-analysis/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ux-strategy/skills/competitive-analysis/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/content-strategy/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ux-strategy/skills/content-strategy/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/design-brief/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ux-strategy/skills/design-brief/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/design-principles/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ux-strategy/skills/design-principles/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/experience-map/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ux-strategy/skills/experience-map/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/information-architecture/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ux-strategy/skills/information-architecture/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/metrics-definition/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ux-strategy/skills/metrics-definition/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/north-star-vision/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ux-strategy/skills/north-star-vision/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/opportunity-framework/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ux-strategy/skills/opportunity-framework/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/service-blueprint/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ux-strategy/skills/service-blueprint/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#ux-strategy/skills/stakeholder-alignment/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "ux-strategy/skills/stakeholder-alignment/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-affordance/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "visual-critique/skills/critique-affordance/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-brand-consistency/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "visual-critique/skills/critique-brand-consistency/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-color/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "visual-critique/skills/critique-color/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-composition/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "visual-critique/skills/critique-composition/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-information-density/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "visual-critique/skills/critique-information-density/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-typography/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "visual-critique/skills/critique-typography/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "owl-listener/designer-skills#visual-critique/skills/critique-visual-hierarchy/SKILL.md",
-      "repository": "owl-listener/designer-skills",
-      "path": "visual-critique/skills/critique-visual-hierarchy/SKILL.md",
-      "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
-    },
-    {
-      "skillKey": "bangtutorial/bang-motion#SKILL.md",
-      "repository": "bangtutorial/bang-motion",
+      "skillKey": "titanwings/distilly#SKILL.md",
+      "repository": "titanwings/distilly",
       "path": "SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-06T06:37:28.206Z"
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "pascalorg/editor#.agents/skills/open-pr/SKILL.md",
+      "repository": "pascalorg/editor",
+      "path": ".agents/skills/open-pr/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "pascalorg/editor#.agents/skills/review-architecture/SKILL.md",
+      "repository": "pascalorg/editor",
+      "path": ".agents/skills/review-architecture/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "pascalorg/editor#skills/architect/SKILL.md",
+      "repository": "pascalorg/editor",
+      "path": "skills/architect/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "pascalorg/editor#skills/furniture-fit/SKILL.md",
+      "repository": "pascalorg/editor",
+      "path": "skills/furniture-fit/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "pascalorg/editor#skills/pascal-3d/SKILL.md",
+      "repository": "pascalorg/editor",
+      "path": "skills/pascal-3d/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#.agents/skills/add-byok-provider/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": ".agents/skills/add-byok-provider/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#.agents/skills/desktop-client-dev/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": ".agents/skills/desktop-client-dev/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#.agents/skills/odui-apply/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": ".agents/skills/odui-apply/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#.agents/skills/odui-build/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": ".agents/skills/odui-build/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#.agents/skills/odui-check/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": ".agents/skills/odui-check/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#.agents/skills/odui-dev/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": ".agents/skills/odui-dev/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#.codex-plugin/onboarding/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": ".codex-plugin/onboarding/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/8-bit-orbit-video-template/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/8-bit-orbit-video-template/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/ad-creative/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/ad-creative/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/after-hours-editorial-template/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/after-hours-editorial-template/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/agent-browser/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/agent-browser/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/ai-music-album/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/ai-music-album/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/algorithmic-art/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/algorithmic-art/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/animate/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/animate/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/apple-hig/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/apple-hig/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/article-magazine/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/article-magazine/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/artifacts-builder/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/artifacts-builder/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/brainstorming/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/brainstorming/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/brand-extract/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/brand-extract/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/brand-guidelines/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/brand-guidelines/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/brandkit/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/brandkit/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/brutalist-skill/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/brutalist-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/canvas-design/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/canvas-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/card-twitter/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/card-twitter/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/card-xiaohongshu/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/card-xiaohongshu/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/chat-motion-overlay/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/chat-motion-overlay/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/color-expert/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/color-expert/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/competitive-ads-extractor/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/competitive-ads-extractor/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/copywriting/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/copywriting/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/creative-director/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/creative-director/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/d3-visualization/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/d3-visualization/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/data-report/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/data-report/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/deck-guizang-editorial/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/deck-guizang-editorial/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/deck-open-slide-canvas/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/deck-open-slide-canvas/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/deck-swiss-international/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/deck-swiss-international/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/design-brief/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/design-brief/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/design-consultation/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/design-consultation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/design-md/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/design-md/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/design-review/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/design-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/digits-fintech-swiss-template/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/digits-fintech-swiss-template/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/doc-kami-parchment/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/doc-kami-parchment/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/doc/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/doc/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/docx/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/docx/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/domain-name-brainstormer/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/domain-name-brainstormer/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/ecommerce-image-workflow/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/ecommerce-image-workflow/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/editorial-burgundy-principles-template/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/editorial-burgundy-principles-template/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/emil-design-eng/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/emil-design-eng/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/emilkowalski-motion/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/emilkowalski-motion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/enhance-prompt/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/enhance-prompt/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/export-download-debugging/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/export-download-debugging/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/faq-page/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/faq-page/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/field-notes-editorial-template/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/field-notes-editorial-template/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/figma-code-connect-components/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/figma-code-connect-components/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/figma-create-design-system-rules/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/figma-create-design-system-rules/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/figma-create-new-file/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/figma-create-new-file/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/figma-generate-design/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/figma-generate-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/figma-generate-library/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/figma-generate-library/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/figma-implement-design/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/figma-implement-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/figma-use/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/figma-use/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/flutter-animating-apps/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/flutter-animating-apps/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/frame-data-chart-nyt/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/frame-data-chart-nyt/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/frame-flowchart-sticky/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/frame-flowchart-sticky/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/frame-glitch-title/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/frame-glitch-title/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/frame-light-leak-cinema/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/frame-light-leak-cinema/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/frame-liquid-bg-hero/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/frame-liquid-bg-hero/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/frame-logo-outro/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/frame-logo-outro/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/frame-macos-notification/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/frame-macos-notification/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/frontend-design/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/frontend-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/frontend-dev/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/frontend-dev/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/frontend-skill/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/frontend-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/frontend-slides/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/frontend-slides/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/full-page-screenshot/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/full-page-screenshot/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/gif-sticker-maker/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/gif-sticker-maker/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/gpt-tasteskill/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/gpt-tasteskill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/gsap-core/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/gsap-core/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/gsap-frameworks/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/gsap-frameworks/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/gsap-performance/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/gsap-performance/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/gsap-plugins/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/gsap-plugins/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/gsap-react/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/gsap-react/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/gsap-scrolltrigger/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/gsap-scrolltrigger/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/gsap-timeline/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/gsap-timeline/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/gsap-utils/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/gsap-utils/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/hand-drawn-diagrams/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/hand-drawn-diagrams/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/hatch-pet/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/hatch-pet/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/html-ppt-retro-quarterly-review/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/html-ppt-retro-quarterly-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/huashu-art-motion/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/huashu-art-motion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/image-enhancer/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/image-enhancer/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/image-to-code-skill/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/image-to-code-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/imagegen-frontend-mobile/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/imagegen-frontend-mobile/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/imagegen-frontend-web/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/imagegen-frontend-web/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/imagegen/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/imagegen/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/imagen/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/imagen/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/impeccable-design-polish/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/impeccable-design-polish/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/library-curator/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/library-curator/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/login-flow/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/login-flow/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/marketing-psychology/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/marketing-psychology/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/minimalist-skill/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/minimalist-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/minimax-docx/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/minimax-docx/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/minimax-pdf/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/minimax-pdf/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/mockup-device-3d/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/mockup-device-3d/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/motion-design/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/motion-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/motion-lab/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/motion-lab/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/nanobanana-ppt/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/nanobanana-ppt/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/od-next-media-inputs/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/od-next-media-inputs/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/oil-motion/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/oil-motion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/output-skill/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/output-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/paywall-upgrade-cro/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/paywall-upgrade-cro/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/pdf/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/pdf/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/pixelbin-media/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/pixelbin-media/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/plan-design-review/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/plan-design-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/platform-design/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/platform-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/poster-hero/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/poster-hero/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/ppt-keynote/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/ppt-keynote/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/pptx-generator/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/pptx-generator/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/pptx-html-fidelity-audit/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/pptx-html-fidelity-audit/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/pptx/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/pptx/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/pr-feedback-quality-gate/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/pr-feedback-quality-gate/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/redesign-skill/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/redesign-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/reference-design-contract/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/reference-design-contract/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/release-notes-one-pager/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/release-notes-one-pager/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/remotion/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/remotion/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/replicate/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/replicate/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/research-decision-room/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/research-decision-room/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/resume-modern/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/resume-modern/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/review-animations/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/review-animations/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/screenshot/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/screenshot/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/screenshots-marketing/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/screenshots-marketing/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/shadcn-ui/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/shadcn-ui/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/shader-dev/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/shader-dev/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/slack-gif-creator/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/slack-gif-creator/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/slides/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/slides/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/social-reddit-card/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/social-reddit-card/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/social-spotify-card/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/social-spotify-card/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/social-x-post-card/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/social-x-post-card/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/soft-skill/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/soft-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/sora/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/sora/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/speech/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/speech/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/stitch-loop/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/stitch-loop/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/stitch-skill/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/stitch-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/swiftui-design/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/swiftui-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/swiss-creative-mode-template/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/swiss-creative-mode-template/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/swiss-user-research-video-template/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/swiss-user-research-video-template/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/taste-skill-v1/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/taste-skill-v1/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/taste-skill/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/taste-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/theme-factory/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/theme-factory/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/threejs/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/threejs/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/ui-animation/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/ui-animation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/ui-skills/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/ui-skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/ui-ux-pro-max/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/ui-ux-pro-max/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/venice-audio-music/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/venice-audio-music/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/venice-audio-speech/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/venice-audio-speech/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/venice-image-edit/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/venice-image-edit/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/venice-image-generate/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/venice-image-generate/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/venice-video/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/venice-video/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/vfx-text-cursor/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/vfx-text-cursor/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/video-downloader/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/video-downloader/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/video-hyperframes/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/video-hyperframes/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/web-artifacts-builder/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/web-artifacts-builder/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/web-clone/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/web-clone/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/web-design-guidelines/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/web-design-guidelines/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/weread-year-in-review-video-template/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/weread-year-in-review-video-template/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/wpds/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/wpds/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/writing-guidelines/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/writing-guidelines/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/skills/youtube-clipper/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/skills/youtube-clipper/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/article-magazine/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/article-magazine/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/blog-post/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/blog-post/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/card-twitter/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/card-twitter/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/card-xiaohongshu/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/card-xiaohongshu/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/clinical-case-report/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/clinical-case-report/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/codex-interactive-capability-map/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/codex-interactive-capability-map/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/contact-widget/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/contact-widget/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/critique/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/critique/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/dashboard/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/dashboard/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/data-report/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/data-report/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/dating-web/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/dating-web/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/deck-guizang-editorial/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/deck-guizang-editorial/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/deck-open-slide-canvas/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/deck-open-slide-canvas/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/deck-swiss-international/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/deck-swiss-international/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/digital-eguide/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/digital-eguide/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "nexu-io/openmotion#library/design/templates/doc-kami-parchment/SKILL.md",
+      "repository": "nexu-io/openmotion",
+      "path": "library/design/templates/doc-kami-parchment/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "eigent-ai/eigent#resources/example-skills/docx/SKILL.md",
+      "repository": "eigent-ai/eigent",
+      "path": "resources/example-skills/docx/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "eigent-ai/eigent#resources/example-skills/pdf/SKILL.md",
+      "repository": "eigent-ai/eigent",
+      "path": "resources/example-skills/pdf/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "eigent-ai/eigent#resources/example-skills/pptx/SKILL.md",
+      "repository": "eigent-ai/eigent",
+      "path": "resources/example-skills/pptx/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "eigent-ai/eigent#resources/example-skills/skill-creator/SKILL.md",
+      "repository": "eigent-ai/eigent",
+      "path": "resources/example-skills/skill-creator/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "eigent-ai/eigent#resources/example-skills/skill-security-auditor/SKILL.md",
+      "repository": "eigent-ai/eigent",
+      "path": "resources/example-skills/skill-security-auditor/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "eigent-ai/eigent#resources/example-skills/xlsx/SKILL.md",
+      "repository": "eigent-ai/eigent",
+      "path": "resources/example-skills/xlsx/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "erkamyaman/rust-anything#directory/skills/rust-anything/SKILL.md",
+      "repository": "erkamyaman/rust-anything",
+      "path": "directory/skills/rust-anything/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "erkamyaman/rust-anything#plugin/skills/rust-anything/SKILL.md",
+      "repository": "erkamyaman/rust-anything",
+      "path": "plugin/skills/rust-anything/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "erkamyaman/rust-anything#skills/rust-anything/SKILL.md",
+      "repository": "erkamyaman/rust-anything",
+      "path": "skills/rust-anything/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
+    },
+    {
+      "skillKey": "patch-gg/pixelfx#skills/pixelfx/SKILL.md",
+      "repository": "patch-gg/pixelfx",
+      "path": "skills/pixelfx/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T05:07:25.254Z"
     }
   ],
   "removed": [],
@@ -2501,14 +1730,6 @@
   "research_candidates": [],
   "captured_sources": [
     {
-      "skillKey": "designed-by-ai/skills#skills/design-mobile-apps/SKILL.md",
-      "name": "design-mobile-apps",
-      "repository": "designed-by-ai/skills",
-      "path": "skills/design-mobile-apps/SKILL.md",
-      "existingPage": false,
-      "captureAction": "new-source"
-    },
-    {
       "skillKey": "vercel-labs/skills#skills/find-skills/SKILL.md",
       "name": "find-skills",
       "repository": "vercel-labs/skills",
@@ -2521,6 +1742,14 @@
       "name": "technical-writer",
       "repository": "vercel-labs/agent-browser",
       "path": ".agents/skills/technical-writer/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "vercel-labs/agent-browser#skill-data/agentcore/SKILL.md",
+      "name": "agentcore",
+      "repository": "vercel-labs/agent-browser",
+      "path": "skill-data/agentcore/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
@@ -2829,15 +2058,24 @@
       "captureAction": "updated-source"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "repository": "agentskills/agentskills",
+      "reason": "no_actual_skill_md_found"
+    },
+    {
+      "repository": "alibaba/zvec",
+      "reason": "no_actual_skill_md_found"
+    }
+  ],
   "publication": {
     "status": "published",
-    "releaseId": "20261206T064049Z",
-    "publishedAt": "2026-12-06T07:23:38.323Z",
+    "releaseId": "20261207T050957Z",
+    "publishedAt": "2026-12-07T05:43:54.034Z",
     "reason": "网站完整发布、代理缓存和公网核验成功。",
-    "collectionStartedAt": "2026-12-06T06:37:28.206Z",
-    "releaseManifest": "output/deploy/20261206T064049Z/site-files.sha256",
-    "manifestSha256": "bd614e8771fafbb105e74f21b2ec0c33488a4d914b87759e48ec440e612ee45f",
+    "collectionStartedAt": "2026-12-07T05:07:25.254Z",
+    "releaseManifest": "output/deploy/20261207T050957Z/site-files.sha256",
+    "manifestSha256": "4ce1b03b823031daf7b46bd10e2dfa40a340d8f973fed3d0b8e1d6a4487bf8b7",
     "verifiedFiles": 4375
   }
 }
