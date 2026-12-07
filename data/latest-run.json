@@ -1,23 +1,24 @@
 {
-  "snapshot_at": "2026-12-07T07:29:57.854Z",
+  "snapshot_at": "2026-12-07T19:50:21.735Z",
   "report_matches_snapshot": true,
-  "started_at": "2026-12-07T07:29:57.854Z",
-  "finished_at": "2026-12-07T07:30:36.057Z",
-  "collection_status": "partial",
+  "started_at": "2026-12-07T19:50:21.735Z",
+  "finished_at": "2026-12-07T19:51:03.111Z",
+  "collection_status": "success",
   "collection": {
     "repositoriesChecked": 12,
-    "documentsConsidered": 85,
-    "documentsRead": 42,
+    "repositoriesWithoutSkills": 1,
+    "documentsConsidered": 245,
+    "documentsRead": 41,
     "quotaSkippedBeforeFetch": 0,
-    "observationSkippedBeforeFetch": 43,
+    "observationSkippedBeforeFetch": 204,
     "exceptionalAdmitted": 0,
     "admitted": 0,
     "updated": 35,
-    "rejected": 43,
-    "failed": 3,
-    "sourceRecordsCaptured": 42,
-    "validSourceDocuments": 42,
-    "mergedSourceCopies": 7,
+    "rejected": 204,
+    "failed": 0,
+    "sourceRecordsCaptured": 41,
+    "validSourceDocuments": 41,
+    "mergedSourceCopies": 6,
     "researchCandidates": 0,
     "sourceRecordsFirstCapturedToday": 0,
     "sourceRecordsFirstCapturedThisRun": 0,
@@ -27,7 +28,7 @@
     "reviewRequired": 0
   },
   "admission": {
-    "sourceRecordsCaptured": 42,
+    "sourceRecordsCaptured": 41,
     "publicPrimarySources": 3885,
     "mergedSourceCopies": 291,
     "researchCandidates": 4,
@@ -37,7 +38,7 @@
     "publicCatalogCount": 4064,
     "rejectedReads": 0,
     "quotaSkippedBeforeFetch": 0,
-    "documentsConsidered": 85,
+    "documentsConsidered": 245,
     "note": "采集来源、唯一主来源与新增独立页面分别计数；额度跳过不计为正文读取或格式拒绝。副本保留证据，内部自动化待研究。"
   },
   "catalog": {
@@ -300,301 +301,1428 @@
       "repository": "vercel-labs/agent-browser",
       "path": "skill-data/poppy/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
       "skillKey": "designed-by-ai/skills#skills/design-mobile-apps/SKILL.md",
       "repository": "designed-by-ai/skills",
       "path": "skills/design-mobile-apps/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/brainstorming/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/brainstorming/SKILL.md",
+      "skillKey": "scenario-labs/skills#.agents/skills/pr-handle-comments/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": ".agents/skills/pr-handle-comments/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/chinese-code-review/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/chinese-code-review/SKILL.md",
+      "skillKey": "scenario-labs/skills#.agents/skills/pr-squash-message/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": ".agents/skills/pr-squash-message/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/chinese-commit-conventions/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/chinese-commit-conventions/SKILL.md",
+      "skillKey": "scenario-labs/skills#.agents/skills/pr-summary/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": ".agents/skills/pr-summary/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/chinese-documentation/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/chinese-documentation/SKILL.md",
+      "skillKey": "scenario-labs/skills#.agents/skills/skill-creator/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": ".agents/skills/skill-creator/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/chinese-git-workflow/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/chinese-git-workflow/SKILL.md",
+      "skillKey": "scenario-labs/skills#.agents/skills/skill-development/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": ".agents/skills/skill-development/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/diagnosing-superpowers/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/diagnosing-superpowers/SKILL.md",
+      "skillKey": "scenario-labs/skills#.agents/skills/skills-pr-handle/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": ".agents/skills/skills-pr-handle/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/dispatching-parallel-agents/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/dispatching-parallel-agents/SKILL.md",
+      "skillKey": "scenario-labs/skills#.agents/skills/skills-validate/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": ".agents/skills/skills-validate/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/executing-plans/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/executing-plans/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/3dsmax/scenario-3dsmax-animation-rigging/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/3dsmax/scenario-3dsmax-animation-rigging/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/finishing-a-development-branch/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/finishing-a-development-branch/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/3dsmax/scenario-3dsmax-archviz/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/3dsmax/scenario-3dsmax-archviz/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/mcp-builder/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/mcp-builder/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/3dsmax/scenario-3dsmax-expert/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/3dsmax/scenario-3dsmax-expert/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/receiving-code-review/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/receiving-code-review/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/3dsmax/scenario-3dsmax-fx/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/3dsmax/scenario-3dsmax-fx/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/requesting-code-review/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/requesting-code-review/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/3dsmax/scenario-3dsmax-game-assets/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/3dsmax/scenario-3dsmax-game-assets/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/subagent-driven-development/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/subagent-driven-development/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/3dsmax/scenario-3dsmax-generation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/3dsmax/scenario-3dsmax-generation/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/systematic-debugging/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/systematic-debugging/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/3dsmax/scenario-3dsmax-lighting-rendering/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/3dsmax/scenario-3dsmax-lighting-rendering/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/test-driven-development/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/test-driven-development/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/3dsmax/scenario-3dsmax-materials/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/3dsmax/scenario-3dsmax-materials/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/using-git-worktrees/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/using-git-worktrees/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/3dsmax/scenario-3dsmax-modeling/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/3dsmax/scenario-3dsmax-modeling/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/using-superpowers/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/using-superpowers/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/3dsmax/scenario-3dsmax-scene/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/3dsmax/scenario-3dsmax-scene/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/verification-before-completion/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/verification-before-completion/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/3dsmax/scenario-3dsmax-scripting/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/3dsmax/scenario-3dsmax-scripting/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/workflow-runner/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/workflow-runner/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/3dsmax/scenario-3dsmax-uv-baking/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/3dsmax/scenario-3dsmax-uv-baking/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/writing-plans/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/writing-plans/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-animation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-animation/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jnmetacode/superpowers-zh#skills/writing-skills/SKILL.md",
-      "repository": "jnmetacode/superpowers-zh",
-      "path": "skills/writing-skills/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-blockout/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-blockout/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#.agents/skills/upgrading-core-dependencies/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": ".agents/skills/upgrading-core-dependencies/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-expert/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-expert/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/pi-thinkrail-workflow/skills/asking-user-questions/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/pi-thinkrail-workflow/skills/asking-user-questions/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-export/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-export/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/pi-thinkrail-workflow/skills/brainstorming/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/pi-thinkrail-workflow/skills/brainstorming/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-geometry-nodes/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-geometry-nodes/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/pi-thinkrail-workflow/skills/choosing-a-workflow/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/pi-thinkrail-workflow/skills/choosing-a-workflow/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-grease-pencil/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-grease-pencil/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/pi-thinkrail-workflow/skills/importing-a-codebase/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/pi-thinkrail-workflow/skills/importing-a-codebase/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-hair/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-hair/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/pi-thinkrail-workflow/skills/reviewing-a-pr/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/pi-thinkrail-workflow/skills/reviewing-a-pr/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-hard-surface/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-hard-surface/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/pi-thinkrail-workflow/skills/setting-up-a-project/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/pi-thinkrail-workflow/skills/setting-up-a-project/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-lighting-rendering/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-lighting-rendering/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/pi-thinkrail-workflow/skills/shipping-a-pr/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/pi-thinkrail-workflow/skills/shipping-a-pr/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-previs-storyboard/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-previs-storyboard/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/pi-thinkrail-workflow/skills/starting-a-new-project/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/pi-thinkrail-workflow/skills/starting-a-new-project/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-retopology/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-retopology/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/pi-thinkrail-workflow/skills/writing-specs/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/pi-thinkrail-workflow/skills/writing-specs/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-rigging/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-rigging/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/pi-thinkrail-workflow/skills/writing-workflow-skills/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/pi-thinkrail-workflow/skills/writing-workflow-skills/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-sculpting/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-sculpting/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/pi-todos/skills/todos/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/pi-todos/skills/todos/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-texturing-shading/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-texturing-shading/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/server/skills/about-thinkrail/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/server/skills/about-thinkrail/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/blender/scenario-blender-uv-baking/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/blender/scenario-blender-uv-baking/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/server/skills/configuring-thinkrail/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/server/skills/configuring-thinkrail/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/maya/scenario-maya-animation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/maya/scenario-maya-animation/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/server/skills/making-thinkrail-extensions/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/server/skills/making-thinkrail-extensions/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/maya/scenario-maya-deformation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/maya/scenario-maya-deformation/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/server/skills/managing-mcp-servers/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/server/skills/managing-mcp-servers/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/maya/scenario-maya-expert/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/maya/scenario-maya-expert/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#packages/spec-graph/skills/spec-graph/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "packages/spec-graph/skills/spec-graph/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/maya/scenario-maya-fx/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/maya/scenario-maya-fx/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "jetbrains/thinkrail#thinkrail-extensions/web-access/skills/librarian/SKILL.md",
-      "repository": "jetbrains/thinkrail",
-      "path": "thinkrail-extensions/web-access/skills/librarian/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/maya/scenario-maya-groom/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/maya/scenario-maya-groom/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "el4cteo/fast-anything#skills/fast-anything/SKILL.md",
-      "repository": "el4cteo/fast-anything",
-      "path": "skills/fast-anything/SKILL.md",
+      "skillKey": "scenario-labs/skills#skills/dcc/maya/scenario-maya-lighting-rendering/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/maya/scenario-maya-lighting-rendering/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
     },
     {
-      "skillKey": "rindig/icm-architect#SKILL.md",
-      "repository": "rindig/icm-architect",
+      "skillKey": "scenario-labs/skills#skills/dcc/maya/scenario-maya-lookdev/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/maya/scenario-maya-lookdev/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/maya/scenario-maya-modeling/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/maya/scenario-maya-modeling/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/maya/scenario-maya-pipeline-scripting/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/maya/scenario-maya-pipeline-scripting/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/maya/scenario-maya-retopology-uv/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/maya/scenario-maya-retopology-uv/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/maya/scenario-maya-rigging/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/maya/scenario-maya-rigging/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/zbrush/scenario-zbrush-automation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/zbrush/scenario-zbrush-automation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/zbrush/scenario-zbrush-character-creature/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/zbrush/scenario-zbrush-character-creature/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/zbrush/scenario-zbrush-expert/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/zbrush/scenario-zbrush-expert/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/zbrush/scenario-zbrush-hard-surface/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/zbrush/scenario-zbrush-hard-surface/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/zbrush/scenario-zbrush-paint-render/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/zbrush/scenario-zbrush-paint-render/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/zbrush/scenario-zbrush-pose-print/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/zbrush/scenario-zbrush-pose-print/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/zbrush/scenario-zbrush-retopology-export/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/zbrush/scenario-zbrush-retopology-export/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/zbrush/scenario-zbrush-sculpting/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/zbrush/scenario-zbrush-sculpting/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/dcc/zbrush/scenario-zbrush-stylized/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/dcc/zbrush/scenario-zbrush-stylized/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-2d/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-2d/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-3d-world/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-3d-world/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-animation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-animation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-architecture/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-architecture/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-audio/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-audio/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-expert/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-expert/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-gameplay/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-gameplay/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-multiplayer/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-multiplayer/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-performance-export/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-performance-export/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-pipeline-automation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-pipeline-automation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-rendering-lighting/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-rendering-lighting/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-shaders/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-shaders/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-ui/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-ui/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/godot/scenario-godot-vfx/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/godot/scenario-godot-vfx/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-animation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-animation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-architecture/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-architecture/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-assets/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-assets/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-data/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-data/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-environment/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-environment/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-expert/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-expert/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-gameplay/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-gameplay/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-luau/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-luau/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-monetization/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-monetization/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-networking/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-networking/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-performance/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-performance/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-tooling/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-tooling/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-ui/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-ui/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/roblox/scenario-roblox-vfx-audio/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/roblox/scenario-roblox-vfx-audio/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-2d/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-2d/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-animation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-animation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-architecture/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-architecture/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-expert/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-expert/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-gameplay/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-gameplay/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-mobile/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-mobile/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-performance/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-performance/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-pipeline-automation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-pipeline-automation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-rendering-lighting/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-rendering-lighting/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-shaders/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-shaders/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-ui/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-ui/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-vfx/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-vfx/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-web/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-web/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unity/scenario-unity-world-building/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unity/scenario-unity-world-building/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unreal/scenario-unreal-animation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unreal/scenario-unreal-animation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unreal/scenario-unreal-cinematics/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unreal/scenario-unreal-cinematics/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unreal/scenario-unreal-expert/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unreal/scenario-unreal-expert/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unreal/scenario-unreal-gameplay/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unreal/scenario-unreal-gameplay/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unreal/scenario-unreal-lighting-rendering/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unreal/scenario-unreal-lighting-rendering/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unreal/scenario-unreal-materials/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unreal/scenario-unreal-materials/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unreal/scenario-unreal-performance/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unreal/scenario-unreal-performance/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unreal/scenario-unreal-pipeline-automation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unreal/scenario-unreal-pipeline-automation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unreal/scenario-unreal-vfx/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unreal/scenario-unreal-vfx/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/game-engines/unreal/scenario-unreal-world-building/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/game-engines/unreal/scenario-unreal-world-building/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-3d-worlds/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-3d-worlds/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-3d/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-3d/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-ace-step/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-ace-step/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-ad-variants/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-ad-variants/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-admin-analytics/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-admin-analytics/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-asset-analysis/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-asset-analysis/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-audio/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-audio/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-blender-2d-animation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-blender-2d-animation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-blender/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-blender/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-brand-kit/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-brand-kit/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-caption-studio/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-caption-studio/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-chatgpt-pet-create/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-chatgpt-pet-create/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-chatgpt-pet-update/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-chatgpt-pet-update/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-comic-creator/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-comic-creator/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-consistency/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-consistency/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-delete-restore/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-delete-restore/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-elevenlabs/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-elevenlabs/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-fan-cam/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-fan-cam/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-formats/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-formats/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-game-assets/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-game-assets/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-game-ua-ads/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-game-ua-ads/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-gemini-image/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-gemini-image/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-gemini-omni/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-gemini-omni/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-gpt-image/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-gpt-image/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-grok-imagine-image/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-grok-imagine-image/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-grok-imagine-video/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-grok-imagine-video/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-identity-library/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-identity-library/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-ideogram/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-ideogram/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-image-editing/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-image-editing/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-image/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-image/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-inspiration/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-inspiration/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-kinetic-film/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-kinetic-film/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-kinetic-music-video/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-kinetic-music-video/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-kling/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-kling/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-luma-image/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-luma-image/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-luma-video/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-luma-video/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-mai-image/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-mai-image/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-meshy/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-meshy/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-minimax-music/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-minimax-music/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-minimax-video/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-minimax-video/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-model-comparison/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-model-comparison/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-model-training/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-model-training/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-moderation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-moderation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-motion-loops/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-motion-loops/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-multi-reference/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-multi-reference/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-orbit-views/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-orbit-views/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-patina-retexture/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-patina-retexture/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-playable-ads/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-playable-ads/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-product-shots/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-product-shots/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-quality-gate/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-quality-gate/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-reel-recast/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-reel-recast/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-refine-loop/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-refine-loop/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-report/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-report/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-reve/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-reve/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-rodin/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-rodin/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-runway/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-runway/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-seedance-drafts/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-seedance-drafts/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-seedance-music-video/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-seedance-music-video/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-seedance-storyboard/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-seedance-storyboard/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-seedance/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-seedance/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-seedream/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-seedream/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-side-view-game-kit/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-side-view-game-kit/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-skyboxes/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-skyboxes/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-sonilo/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-sonilo/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-sparc3d/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-sparc3d/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-sprite-animation/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-sprite-animation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-storyboards/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-storyboards/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-task-tracking/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-task-tracking/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-team-admin/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-team-admin/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-text-overlay/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-text-overlay/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-textures/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-textures/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-thumbnails/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-thumbnails/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-ugc/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-ugc/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "scenario-labs/skills#skills/scenario-veo/SKILL.md",
+      "repository": "scenario-labs/skills",
+      "path": "skills/scenario-veo/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "aminblg/simpleenglish#skills/simple-english/SKILL.md",
+      "repository": "aminblg/simpleenglish",
+      "path": "skills/simple-english/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "isjiamu/gzh-design-skill#SKILL.md",
+      "repository": "isjiamu/gzh-design-skill",
       "path": "SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-07T07:29:57.854Z"
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "t3dotgg/tstack#skills/babysit-pr/SKILL.md",
+      "repository": "t3dotgg/tstack",
+      "path": "skills/babysit-pr/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "t3dotgg/tstack#skills/catch-up/SKILL.md",
+      "repository": "t3dotgg/tstack",
+      "path": "skills/catch-up/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "t3dotgg/tstack#skills/council/SKILL.md",
+      "repository": "t3dotgg/tstack",
+      "path": "skills/council/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "t3dotgg/tstack#skills/file-pr/SKILL.md",
+      "repository": "t3dotgg/tstack",
+      "path": "skills/file-pr/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "t3dotgg/tstack#skills/full-send/SKILL.md",
+      "repository": "t3dotgg/tstack",
+      "path": "skills/full-send/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "t3dotgg/tstack#skills/full-stop/SKILL.md",
+      "repository": "t3dotgg/tstack",
+      "path": "skills/full-stop/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "t3dotgg/tstack#skills/leaving-pr-comments/SKILL.md",
+      "repository": "t3dotgg/tstack",
+      "path": "skills/leaving-pr-comments/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "t3dotgg/tstack#skills/modernize/SKILL.md",
+      "repository": "t3dotgg/tstack",
+      "path": "skills/modernize/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "t3dotgg/tstack#skills/sol-loop/SKILL.md",
+      "repository": "t3dotgg/tstack",
+      "path": "skills/sol-loop/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "t3dotgg/tstack#skills/takeover/SKILL.md",
+      "repository": "t3dotgg/tstack",
+      "path": "skills/takeover/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "jakubkrehel/make-interfaces-feel-better#skills/make-interfaces-feel-better/SKILL.md",
+      "repository": "jakubkrehel/make-interfaces-feel-better",
+      "path": "skills/make-interfaces-feel-better/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "jangviktor-web/nihaixia#SKILL.md",
+      "repository": "jangviktor-web/nihaixia",
+      "path": "SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "plannotator/effective-html#skills/big-pics-little-words/SKILL.md",
+      "repository": "plannotator/effective-html",
+      "path": "skills/big-pics-little-words/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "plannotator/effective-html#skills/design-artifact/SKILL.md",
+      "repository": "plannotator/effective-html",
+      "path": "skills/design-artifact/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "plannotator/effective-html#skills/html-diagram/SKILL.md",
+      "repository": "plannotator/effective-html",
+      "path": "skills/html-diagram/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "plannotator/effective-html#skills/html-plan/SKILL.md",
+      "repository": "plannotator/effective-html",
+      "path": "skills/html-plan/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "plannotator/effective-html#skills/html-prototype/SKILL.md",
+      "repository": "plannotator/effective-html",
+      "path": "skills/html-prototype/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "plannotator/effective-html#skills/html-wireframe/SKILL.md",
+      "repository": "plannotator/effective-html",
+      "path": "skills/html-wireframe/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "plannotator/effective-html#skills/html/SKILL.md",
+      "repository": "plannotator/effective-html",
+      "path": "skills/html/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
+    },
+    {
+      "skillKey": "plannotator/effective-html#skills/one-pager/SKILL.md",
+      "repository": "plannotator/effective-html",
+      "path": "skills/one-pager/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-07T19:50:21.735Z"
     }
   ],
   "removed": [],
@@ -639,13 +1767,6 @@
       "primarySkillKey": "heygen-com/hyperframes#.agents/skills/seam-craft/SKILL.md",
       "repository": "heygen-com/hyperframes",
       "path": ".claude/skills/seam-craft/SKILL.md",
-      "reason": "identical-source-sha256"
-    },
-    {
-      "skillKey": "wheresryan22/anatomy#SKILL.md",
-      "primarySkillKey": "anbeime/skill#skills/anatomy/anatomy/SKILL.md",
-      "repository": "wheresryan22/anatomy",
-      "path": "SKILL.md",
       "reason": "identical-source-sha256"
     }
   ],
@@ -978,38 +2099,17 @@
       "path": "skills/style-sampling/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "wheresryan22/anatomy#SKILL.md",
-      "name": "anatomy",
-      "repository": "wheresryan22/anatomy",
-      "path": "SKILL.md",
-      "existingPage": false,
-      "captureAction": "updated-source"
     }
   ],
-  "errors": [
-    {
-      "repository": "yaoapp/yao",
-      "reason": "no_actual_skill_md_found"
-    },
-    {
-      "repository": "xixu-me/xget",
-      "reason": "no_actual_skill_md_found"
-    },
-    {
-      "repository": "liyupi/ai-guide",
-      "reason": "no_actual_skill_md_found"
-    }
-  ],
+  "errors": [],
   "publication": {
     "status": "published",
-    "releaseId": "20261207T073210Z",
-    "publishedAt": "2026-12-07T08:05:57.048Z",
+    "releaseId": "20261207T195301Z",
+    "publishedAt": "2026-12-07T20:29:20.354Z",
     "reason": "网站完整发布、代理缓存和公网核验成功。",
-    "collectionStartedAt": "2026-12-07T07:29:57.854Z",
-    "releaseManifest": "output/deploy/20261207T073210Z/site-files.sha256",
-    "manifestSha256": "473bbbd72888af373b05340dd8e946f5b94af5c7ea22286eeccaec3e8a6a6826",
+    "collectionStartedAt": "2026-12-07T19:50:21.735Z",
+    "releaseManifest": "output/deploy/20261207T195301Z/site-files.sha256",
+    "manifestSha256": "bb41791432eb4de0a0b8f13c2e12048be4a0c17b8ba6bba7d40b7a4cb2f0d428",
     "verifiedFiles": 4375
   }
 }
