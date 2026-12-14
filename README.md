@@ -1,12 +1,12 @@
 # 小贺 AI Skills Radar
 
-以独立 Skill 源文件为单位的资料目录与仓库热度快照，使用[小贺 AI Skills 目录](https://ai.xiao-he.top/skills.html)的同源数据。网站当前保留 **4065** 个目录页面；本仓库按源文件身份聚合为 **4063** 条资料，其中 **4054** 条已抓到实际 SKILL.md，另外 **9** 条历史资料尚未定位并抓取源文件。所有网站页面、别名及各自的版本证据均保留在 `directory_pages`，未删除网站页面。
+以独立 Skill 源文件为单位的资料目录与仓库热度快照，使用[小贺 AI Skills 目录](https://ai.xiao-he.top/skills.html)的同源数据。网站当前保留 **4066** 个目录页面；本仓库按源文件身份聚合为 **4064** 条资料，其中 **4055** 条已抓到实际 SKILL.md，另外 **9** 条历史资料尚未定位并抓取源文件。所有网站页面、别名及各自的版本证据均保留在 `directory_pages`，未删除网站页面。
 
 - [浏览中文 Skills 目录](https://ai.xiao-he.top/skills.html)
 - [下载 JSON](data/skills-directory.json) · [下载 CSV](data/skills-directory.csv)
 - [查看采集报告](data/latest-run.json) · [数据字段](docs/data-fields.md) · [采集与排序规则](docs/scoring-method.md)
 
-数据快照：`2026-12-13T19:52:40.465Z`。网站发布成功后，发布流水线再同步本仓库；单独的采集成功记录不代表网站已发布。
+数据快照：`2026-12-14T19:50:52.430Z`。网站发布成功后，发布流水线再同步本仓库；单独的采集成功记录不代表网站已发布。
 
 > 自动采集不等于安装实测、安全审计或官方推荐。Stars、增长与热度均为仓库级快照，不是单个 Skill 的安装量。同一仓库中的不同 Skill 会共享这些仓库指标。
 
@@ -14,26 +14,26 @@
 
 | 顺序 | Skill | 所属仓库 | 仓库 Stars | 仓库热度 | 详情 |
 | ---: | --- | --- | ---: | ---: | --- |
-| 1 | [hyperframes-cli](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/skills/hyperframes-cli/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/hyperframes-cli.html) |
-| 2 | [hyperframes](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/skills/hyperframes/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/hyperframes.html) |
-| 3 | [hyperframes-registry](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/skills/hyperframes-registry/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/hyperframes-registry.html) |
-| 4 | [remotion-to-hyperframes](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/skills/remotion-to-hyperframes/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/remotion-to-hyperframes.html) |
-| 5 | [media-use](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/skills/media-use/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/media-use.html) |
-| 6 | [slideshow](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/skills/slideshow/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/slideshow.html) |
-| 7 | [canopy-part-title](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/registry/blocks/canopy-part-title/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-canopy-part-title-b0c97ec65b.html) |
-| 8 | [captions-overlay](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/.agents/skills/captions-overlay/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-captions-overlay-f15d7be7a6.html) |
-| 9 | [changelog-video](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/.agents/skills/changelog-video/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-changelog-video-e1be528ea4.html) |
-| 10 | [code-slice-hero](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/registry/blocks/code-slice-hero/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-code-slice-hero-c7b0c71d79.html) |
-| 11 | [cuboid-carousel](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/registry/blocks/cuboid-carousel/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-cuboid-carousel-972994dfbb.html) |
-| 12 | [cut-the-curve](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/.agents/skills/cut-the-curve/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-cut-the-curve-422d718fb9.html) |
-| 13 | [figma](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/skills/figma/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-figma-74bb4485b8.html) |
-| 14 | [frost-sequence-camera-orbit](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/registry/blocks/frost-sequence-camera-orbit/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-frost-sequence-camera-orbit-705db1026f.html) |
-| 15 | [glass-shard-title](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/registry/blocks/glass-shard-title/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-glass-shard-title-f6c3d12813.html) |
-| 16 | [motion-doctrine](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/.agents/skills/motion-doctrine/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-motion-doctrine-822c3578db.html) |
-| 17 | [orbit-card](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/registry/blocks/orbit-card/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-orbit-card-526ab0f7d0.html) |
-| 18 | [oversized-cursor](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/.agents/skills/oversized-cursor/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-oversized-cursor-216327cc3a.html) |
-| 19 | [reverse-any-video](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/skills/reverse-any-video/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-reverse-any-video-8abf571496.html) |
-| 20 | [seam-craft](https://github.com/heygen-com/hyperframes/blob/6634551c9c1296affde60d4a6b18193c03fbae44/.agents/skills/seam-craft/SKILL.md) | heygen-com/hyperframes | 101825 | 241.85 | [中文资料](https://ai.xiao-he.top/skills/heygen-com-hyperframes-seam-craft-b0c4e34db9.html) |
+| 1 | [rea-analysis-optimization](https://github.com/morluto/rea/blob/8484551fbb1d00cafe77460425f727d003ccb4d3/.agents/skills/rea-analysis-optimization/SKILL.md) | morluto/rea | 499379 | 263.92 | [中文资料](https://ai.xiao-he.top/skills/morluto-rea-rea-analysis-optimization-f651f5acf0.html) |
+| 2 | [rea-changelog-update](https://github.com/morluto/rea/blob/8484551fbb1d00cafe77460425f727d003ccb4d3/.agents/skills/rea-changelog-update/SKILL.md) | morluto/rea | 499379 | 263.92 | [中文资料](https://ai.xiao-he.top/skills/morluto-rea-rea-changelog-update-de22fff3d6.html) |
+| 3 | [rea-ci-tests-audit](https://github.com/morluto/rea/blob/8484551fbb1d00cafe77460425f727d003ccb4d3/.agents/skills/rea-ci-tests-audit/SKILL.md) | morluto/rea | 499379 | 263.92 | [中文资料](https://ai.xiao-he.top/skills/morluto-rea-rea-ci-tests-audit-c1eeed94ab.html) |
+| 4 | [rea-tool-design](https://github.com/morluto/rea/blob/8484551fbb1d00cafe77460425f727d003ccb4d3/.agents/skills/rea-tool-design/SKILL.md) | morluto/rea | 499379 | 263.92 | [中文资料](https://ai.xiao-he.top/skills/morluto-rea-rea-tool-design-5350955a5d.html) |
+| 5 | [reverse-engineer-anything](https://github.com/morluto/rea/blob/8484551fbb1d00cafe77460425f727d003ccb4d3/.cursor-plugin/skills/reverse-engineer-anything/SKILL.md) | morluto/rea | 499379 | 263.92 | [中文资料](https://ai.xiao-he.top/skills/morluto-rea-reverse-engineer-anything-433bdde088.html) |
+| 6 | [reverse-engineer-anything](https://github.com/morluto/rea/blob/8484551fbb1d00cafe77460425f727d003ccb4d3/.agents/skills/reverse-engineer-anything/SKILL.md) | morluto/rea | 499379 | 263.92 | [中文资料](https://ai.xiao-he.top/skills/morluto-rea-reverse-engineer-anything-5599954ab0.html) |
+| 7 | [orchestration](https://github.com/stablyai/orca/blob/cc34a7f3f0f71c1f7399bceb7e88a590b909e93f/skills/orchestration/SKILL.md) | stablyai/orca | 182635 | 261.75 | [中文资料](https://ai.xiao-he.top/skills/orchestration.html) |
+| 8 | [orca-cli](https://github.com/stablyai/orca/blob/cc34a7f3f0f71c1f7399bceb7e88a590b909e93f/skills/orca-cli/SKILL.md) | stablyai/orca | 182635 | 261.75 | [中文资料](https://ai.xiao-he.top/skills/orca-cli.html) |
+| 9 | [jira-tickets](https://github.com/stablyai/orca/blob/cc34a7f3f0f71c1f7399bceb7e88a590b909e93f/skills/jira-tickets/SKILL.md) | stablyai/orca | 182635 | 261.75 | [中文资料](https://ai.xiao-he.top/skills/stablyai-orca-jira-tickets-cf06e6c4b0.html) |
+| 10 | [linear-tickets](https://github.com/stablyai/orca/blob/cc34a7f3f0f71c1f7399bceb7e88a590b909e93f/skills/linear-tickets/SKILL.md) | stablyai/orca | 182635 | 261.75 | [中文资料](https://ai.xiao-he.top/skills/stablyai-orca-linear-tickets-b840d98751.html) |
+| 11 | [orca-chat-visuals](https://github.com/stablyai/orca/blob/cc34a7f3f0f71c1f7399bceb7e88a590b909e93f/resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md) | stablyai/orca | 182635 | 261.75 | [中文资料](https://ai.xiao-he.top/skills/stablyai-orca-orca-chat-visuals-160d7ed405.html) |
+| 12 | [orca-computer-use](https://github.com/stablyai/orca/blob/cc34a7f3f0f71c1f7399bceb7e88a590b909e93f/skills/orca-computer-use/SKILL.md) | stablyai/orca | 182635 | 261.75 | [中文资料](https://ai.xiao-he.top/skills/stablyai-orca-orca-computer-use-f813346771.html) |
+| 13 | [orca-emulator](https://github.com/stablyai/orca/blob/cc34a7f3f0f71c1f7399bceb7e88a590b909e93f/skills/orca-emulator/SKILL.md) | stablyai/orca | 182635 | 261.75 | [中文资料](https://ai.xiao-he.top/skills/stablyai-orca-orca-emulator-edb99642bb.html) |
+| 14 | [orca-emulator-android](https://github.com/stablyai/orca/blob/cc34a7f3f0f71c1f7399bceb7e88a590b909e93f/skills/orca-emulator-android/SKILL.md) | stablyai/orca | 182635 | 261.75 | [中文资料](https://ai.xiao-he.top/skills/stablyai-orca-orca-emulator-android-eb1abbe548.html) |
+| 15 | [orca-jira](https://github.com/stablyai/orca/blob/cc34a7f3f0f71c1f7399bceb7e88a590b909e93f/skills/orca-jira/SKILL.md) | stablyai/orca | 182635 | 261.75 | [中文资料](https://ai.xiao-he.top/skills/stablyai-orca-orca-jira-1c19e40430.html) |
+| 16 | [orca-linear](https://github.com/stablyai/orca/blob/cc34a7f3f0f71c1f7399bceb7e88a590b909e93f/skills/orca-linear/SKILL.md) | stablyai/orca | 182635 | 261.75 | [中文资料](https://ai.xiao-he.top/skills/stablyai-orca-orca-linear-173d971b8c.html) |
+| 17 | [orca-per-workspace-env](https://github.com/stablyai/orca/blob/cc34a7f3f0f71c1f7399bceb7e88a590b909e93f/skills/orca-per-workspace-env/SKILL.md) | stablyai/orca | 182635 | 261.75 | [中文资料](https://ai.xiao-he.top/skills/stablyai-orca-orca-per-workspace-env-a7a1aae827.html) |
+| 18 | [orca-plugin-authoring](https://github.com/stablyai/orca/blob/cc34a7f3f0f71c1f7399bceb7e88a590b909e93f/skills/orca-plugin-authoring/SKILL.md) | stablyai/orca | 182635 | 261.75 | [中文资料](https://ai.xiao-he.top/skills/stablyai-orca-orca-plugin-authoring-a28c209c7b.html) |
+| 19 | [improve-codebase-architecture](https://github.com/mattpocock/skills/blob/665a2d04a818b88e57e5f535f958794134857c25/skills/engineering/improve-codebase-architecture/SKILL.md) | mattpocock/skills | 347097 | 257.16 | [中文资料](https://ai.xiao-he.top/skills/improve-codebase-architecture.html) |
+| 20 | [tdd](https://github.com/mattpocock/skills/blob/665a2d04a818b88e57e5f535f958794134857c25/skills/engineering/tdd/SKILL.md) | mattpocock/skills | 347097 | 257.16 | [中文资料](https://ai.xiao-he.top/skills/tdd.html) |
 
 ## 身份与资料来源
 
