@@ -6,7 +6,7 @@
 - [下载 JSON](data/skills-directory.json) · [下载 CSV](data/skills-directory.csv)
 - [查看采集报告](data/latest-run.json) · [数据字段](docs/data-fields.md) · [采集与排序规则](docs/scoring-method.md)
 
-数据快照：`2026-12-14T19:50:52.430Z`。网站发布成功后，发布流水线再同步本仓库；单独的采集成功记录不代表网站已发布。
+数据快照：`2026-12-15T20:04:50.652Z`。网站发布成功后，发布流水线再同步本仓库；单独的采集成功记录不代表网站已发布。
 
 > 自动采集不等于安装实测、安全审计或官方推荐。Stars、增长与热度均为仓库级快照，不是单个 Skill 的安装量。同一仓库中的不同 Skill 会共享这些仓库指标。
 
