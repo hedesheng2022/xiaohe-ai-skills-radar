@@ -1,24 +1,24 @@
 {
-  "snapshot_at": "2026-12-19T20:04:30.279Z",
+  "snapshot_at": "2026-12-20T20:04:25.066Z",
   "report_matches_snapshot": true,
-  "started_at": "2026-12-19T20:04:30.279Z",
-  "finished_at": "2026-12-19T20:05:18.295Z",
+  "started_at": "2026-12-20T20:04:25.066Z",
+  "finished_at": "2026-12-20T20:05:15.572Z",
   "collection_status": "success",
   "collection": {
     "repositoriesChecked": 12,
     "repositoriesWithoutSkills": 0,
-    "documentsConsidered": 115,
-    "documentsRead": 100,
+    "documentsConsidered": 301,
+    "documentsRead": 135,
     "quotaSkippedBeforeFetch": 0,
-    "observationSkippedBeforeFetch": 15,
+    "observationSkippedBeforeFetch": 166,
     "exceptionalAdmitted": 0,
     "admitted": 0,
-    "updated": 94,
-    "rejected": 15,
+    "updated": 128,
+    "rejected": 166,
     "failed": 0,
-    "sourceRecordsCaptured": 100,
-    "validSourceDocuments": 100,
-    "mergedSourceCopies": 6,
+    "sourceRecordsCaptured": 135,
+    "validSourceDocuments": 135,
+    "mergedSourceCopies": 7,
     "researchCandidates": 0,
     "sourceRecordsFirstCapturedToday": 0,
     "sourceRecordsFirstCapturedThisRun": 0,
@@ -28,17 +28,17 @@
     "reviewRequired": 0
   },
   "admission": {
-    "sourceRecordsCaptured": 100,
+    "sourceRecordsCaptured": 135,
     "publicPrimarySources": 3886,
     "mergedSourceCopies": 258,
     "researchCandidates": 37,
     "existingPagesPreserved": 4065,
-    "existingPagesEnriched": 94,
+    "existingPagesEnriched": 128,
     "publicPageAdditions": 0,
     "publicCatalogCount": 4065,
     "rejectedReads": 0,
     "quotaSkippedBeforeFetch": 0,
-    "documentsConsidered": 115,
+    "documentsConsidered": 301,
     "note": "采集来源、唯一主来源与新增独立页面分别计数；额度跳过不计为正文读取或格式拒绝。副本保留证据，内部自动化待研究。"
   },
   "catalog": {
@@ -302,409 +302,647 @@
       "existingPage": true
     },
     {
-      "skillKey": "teng-lin/notebooklm-py#SKILL.md",
-      "name": "notebooklm",
-      "repository": "teng-lin/notebooklm-py",
+      "skillKey": "jakubkrehel/skills#skills/afk/SKILL.md",
+      "name": "afk",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/afk/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-accessibility/SKILL.md",
+      "name": "better-accessibility",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-accessibility/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-colors/SKILL.md",
+      "name": "better-colors",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-colors/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-interface/SKILL.md",
+      "name": "better-interface",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-interface/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-layout/SKILL.md",
+      "name": "better-layout",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-layout/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-motion/SKILL.md",
+      "name": "better-motion",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-motion/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-typography/SKILL.md",
+      "name": "better-typography",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-typography/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-ui/SKILL.md",
+      "name": "better-ui",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-ui/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-writing/SKILL.md",
+      "name": "better-writing",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-writing/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/break/SKILL.md",
+      "name": "break",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/break/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agents365-ai/drawio-skill#skills/drawio-skill/SKILL.md",
+      "name": "drawio-skill",
+      "repository": "agents365-ai/drawio-skill",
+      "path": "skills/drawio-skill/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/autoresearch/SKILL.md",
+      "name": "autoresearch",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/autoresearch/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/canvas/SKILL.md",
+      "name": "canvas",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/canvas/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/defuddle/SKILL.md",
+      "name": "defuddle",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/defuddle/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/obsidian-bases/SKILL.md",
+      "name": "obsidian-bases",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/obsidian-bases/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/obsidian-markdown/SKILL.md",
+      "name": "obsidian-markdown",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/obsidian-markdown/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/save/SKILL.md",
+      "name": "save",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/save/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/think/SKILL.md",
+      "name": "think",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/think/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-cli/SKILL.md",
+      "name": "wiki-cli",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-cli/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-fold/SKILL.md",
+      "name": "wiki-fold",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-fold/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-ingest/SKILL.md",
+      "name": "wiki-ingest",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-ingest/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-lint/SKILL.md",
+      "name": "wiki-lint",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-lint/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-mode/SKILL.md",
+      "name": "wiki-mode",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-mode/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-query/SKILL.md",
+      "name": "wiki-query",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-query/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-retrieve/SKILL.md",
+      "name": "wiki-retrieve",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-retrieve/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki/SKILL.md",
+      "name": "wiki",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "nicobailon/visual-explainer#plugins/visual-explainer/SKILL.md",
+      "name": "visual-explainer",
+      "repository": "nicobailon/visual-explainer",
+      "path": "plugins/visual-explainer/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/build-artifacts/SKILL.md",
+      "name": "shipping-build-artifacts",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/build-artifacts/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/ci-pipeline-synthesizer/SKILL.md",
+      "name": "ci-pipeline-synthesizer",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/ci-pipeline-synthesizer/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/code-review/SKILL.md",
+      "name": "reviewing-ffmpeg-skill-changes",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/code-review/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/concurrent-branches/SKILL.md",
+      "name": "concurrent-branches",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/concurrent-branches/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/cross-surface-changes/SKILL.md",
+      "name": "shipping-across-surfaces",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/cross-surface-changes/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/defect-reports/SKILL.md",
+      "name": "writing-defect-reports",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/defect-reports/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/destructive-operations/SKILL.md",
+      "name": "guarding-destructive-operations",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/destructive-operations/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/edge-probe/SKILL.md",
+      "name": "probing-edge-values",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/edge-probe/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/first-try-probe/SKILL.md",
+      "name": "probing-first-try-use",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/first-try-probe/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/git-hygiene/SKILL.md",
+      "name": "keeping-git-repos-clean",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/git-hygiene/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/github-actions/SKILL.md",
+      "name": "running-github-actions-efficiently",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/github-actions/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/mcp-server-design/SKILL.md",
+      "name": "building-python-mcp-servers",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/mcp-server-design/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/release-management/SKILL.md",
+      "name": "managing-python-releases",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/release-management/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/reproducing-ci-locally/SKILL.md",
+      "name": "reproducing-ci-locally",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/reproducing-ci-locally/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/review-page-ui/SKILL.md",
+      "name": "building-the-review-page",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/review-page-ui/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/sibling-sweep/SKILL.md",
+      "name": "sweeping-defect-siblings",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/sibling-sweep/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/verifying-external-behavior/SKILL.md",
+      "name": "verifying-external-behavior",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/verifying-external-behavior/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#SKILL.md",
+      "name": "ffmpeg-skill",
+      "repository": "kajisho5/ffmpeg-skill",
       "path": "SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "op7418/guizang-ppt-skill#SKILL.md",
-      "name": "guizang-ppt-skill",
-      "repository": "op7418/guizang-ppt-skill",
+      "skillKey": "kajisho5/ffmpeg-skill#skills/ffmpeg-skill/SKILL.md",
+      "name": "ffmpeg-skill",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": "skills/ffmpeg-skill/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "janestreet/agent_skills#socratic-tutor/SKILL.md",
+      "name": "socratic-tutor",
+      "repository": "janestreet/agent_skills",
+      "path": "socratic-tutor/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#.claude/skills/browser-edge-cases/SKILL.md",
+      "name": "browser-edge-cases",
+      "repository": "aden-hive/hive",
+      "path": ".claude/skills/browser-edge-cases/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/browser-automation/SKILL.md",
+      "name": "hive.browser-automation",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/browser-automation/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/colony-progress-tracker/SKILL.md",
+      "name": "hive.colony-progress-tracker",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/colony-progress-tracker/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/context-preservation/SKILL.md",
+      "name": "hive.context-preservation",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/context-preservation/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/error-recovery/SKILL.md",
+      "name": "hive.error-recovery",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/error-recovery/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/image-generation/SKILL.md",
+      "name": "hive.image-generation",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/image-generation/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/note-taking/SKILL.md",
+      "name": "hive.note-taking",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/note-taking/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/pdf/SKILL.md",
+      "name": "hive.pdf",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/pdf/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/quality-monitor/SKILL.md",
+      "name": "hive.quality-monitor",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/quality-monitor/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/slack-notifications-setup/SKILL.md",
+      "name": "hive.slack-notifications-setup",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/slack-notifications-setup/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/telegram-notifications-setup/SKILL.md",
+      "name": "hive.telegram-notifications-setup",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/telegram-notifications-setup/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/worker-delegation/SKILL.md",
+      "name": "hive.worker-delegation",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/worker-delegation/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/writing-hive-skills/SKILL.md",
+      "name": "hive.writing-hive-skills",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/writing-hive-skills/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/chart-creation-foundations/SKILL.md",
+      "name": "hive.chart-creation-foundations",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/chart-creation-foundations/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/linkedin-automation/SKILL.md",
+      "name": "hive.linkedin-automation",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/linkedin-automation/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/terminal-tools-foundations/SKILL.md",
+      "name": "hive.terminal-tools-foundations",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/terminal-tools-foundations/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/terminal-tools-fs-search/SKILL.md",
+      "name": "hive.terminal-tools-fs-search",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/terminal-tools-fs-search/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/terminal-tools-job-control/SKILL.md",
+      "name": "hive.terminal-tools-job-control",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/terminal-tools-job-control/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/terminal-tools-pty-sessions/SKILL.md",
+      "name": "hive.terminal-tools-pty-sessions",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/terminal-tools-pty-sessions/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/terminal-tools-troubleshooting/SKILL.md",
+      "name": "hive.terminal-tools-troubleshooting",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/terminal-tools-troubleshooting/SKILL.md",
+      "existingPage": true
+    },
+    {
+      "skillKey": "anbeime/skill#SKILL.md",
+      "name": "xiaoyue-companion",
+      "repository": "anbeime/skill",
       "path": "SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "latent-spaces/brag#skills/brag-slim/SKILL.md",
-      "name": "brag-slim",
-      "repository": "latent-spaces/brag",
-      "path": "skills/brag-slim/SKILL.md",
+      "skillKey": "anbeime/skill#antinet-agentteams/skills/doc-parse/SKILL.md",
+      "name": "doc-parse",
+      "repository": "anbeime/skill",
+      "path": "antinet-agentteams/skills/doc-parse/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "latent-spaces/brag#skills/brag/SKILL.md",
-      "name": "brag",
-      "repository": "latent-spaces/brag",
-      "path": "skills/brag/SKILL.md",
+      "skillKey": "anbeime/skill#antinet-agentteams/skills/four-color-cards/SKILL.md",
+      "name": "four-color-cards",
+      "repository": "anbeime/skill",
+      "path": "antinet-agentteams/skills/four-color-cards/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "microsoft/skillopt#plugins/claude-code/skills/skillopt-sleep/SKILL.md",
-      "name": "skillopt-sleep",
-      "repository": "microsoft/skillopt",
-      "path": "plugins/claude-code/skills/skillopt-sleep/SKILL.md",
+      "skillKey": "anbeime/skill#antinet-agentteams/skills/provenance/SKILL.md",
+      "name": "provenance",
+      "repository": "anbeime/skill",
+      "path": "antinet-agentteams/skills/provenance/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "microsoft/skillopt#plugins/codex/skills/skillopt-sleep/SKILL.md",
-      "name": "skillopt-sleep",
-      "repository": "microsoft/skillopt",
-      "path": "plugins/codex/skills/skillopt-sleep/SKILL.md",
+      "skillKey": "anbeime/skill#antinet-agentteams/skills/security-scan/SKILL.md",
+      "name": "security-scan",
+      "repository": "anbeime/skill",
+      "path": "antinet-agentteams/skills/security-scan/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "microsoft/skillopt#plugins/cursor/skills/skillopt-sleep/SKILL.md",
-      "name": "skillopt-sleep",
-      "repository": "microsoft/skillopt",
-      "path": "plugins/cursor/skills/skillopt-sleep/SKILL.md",
+      "skillKey": "anbeime/skill#my-skills/07-微信自动化/wechat-auto-sender/SKILL.md",
+      "name": "wechat-auto-sender",
+      "repository": "anbeime/skill",
+      "path": "my-skills/07-微信自动化/wechat-auto-sender/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "microsoft/skillopt#plugins/dsh/skills/skillopt-sleep/SKILL.md",
-      "name": "skillopt-sleep",
-      "repository": "microsoft/skillopt",
-      "path": "plugins/dsh/skills/skillopt-sleep/SKILL.md",
+      "skillKey": "anbeime/skill#projects/companion-simple/SKILL.md",
+      "name": "xiaoyue-companion",
+      "repository": "anbeime/skill",
+      "path": "projects/companion-simple/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "microsoft/skillopt#plugins/openclaw/SKILL.md",
-      "name": "skillopt-sleep",
-      "repository": "microsoft/skillopt",
-      "path": "plugins/openclaw/SKILL.md",
+      "skillKey": "anbeime/skill#projects/companion-skill/SKILL.md",
+      "name": "companion-skill",
+      "repository": "anbeime/skill",
+      "path": "projects/companion-skill/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#SKILL.md",
-      "name": "context-engineering-collection",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "SKILL.md",
+      "skillKey": "anbeime/skill#skills/RuiC-card-skill/RuiC-card-skill/SKILL.md",
+      "name": "RuiC-card-skill",
+      "repository": "anbeime/skill",
+      "path": "skills/RuiC-card-skill/RuiC-card-skill/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/advanced-evaluation/SKILL.md",
-      "name": "advanced-evaluation",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/advanced-evaluation/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/bdi-mental-states/SKILL.md",
-      "name": "bdi-mental-states",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/bdi-mental-states/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/compaction-control-profiling/SKILL.md",
-      "name": "compaction-control-profiling",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/compaction-control-profiling/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/context-compression/SKILL.md",
-      "name": "context-compression",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/context-compression/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/context-degradation/SKILL.md",
-      "name": "context-degradation",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/context-degradation/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/context-fundamentals/SKILL.md",
-      "name": "context-fundamentals",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/context-fundamentals/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/context-optimization/SKILL.md",
-      "name": "context-optimization",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/context-optimization/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/evaluation/SKILL.md",
-      "name": "evaluation",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/evaluation/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/filesystem-context/SKILL.md",
-      "name": "filesystem-context",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/filesystem-context/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/harness-engineering/SKILL.md",
-      "name": "harness-engineering",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/harness-engineering/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/hosted-agents/SKILL.md",
-      "name": "hosted-agents",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/hosted-agents/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/instruction-surface-security/SKILL.md",
-      "name": "instruction-surface-security",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/instruction-surface-security/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/latent-briefing/SKILL.md",
-      "name": "latent-briefing",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/latent-briefing/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/long-horizon-prompting/SKILL.md",
-      "name": "long-horizon-prompting",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/long-horizon-prompting/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/memory-systems/SKILL.md",
-      "name": "memory-systems",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/memory-systems/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/multi-agent-patterns/SKILL.md",
-      "name": "multi-agent-patterns",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/multi-agent-patterns/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/project-development/SKILL.md",
-      "name": "project-development",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/project-development/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/self-improvement-loops/SKILL.md",
-      "name": "self-improvement-loops",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/self-improvement-loops/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/self-managed-context/SKILL.md",
-      "name": "self-managed-context",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/self-managed-context/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/tool-design/SKILL.md",
-      "name": "tool-design",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/tool-design/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#template/SKILL.md",
+      "skillKey": "anbeime/skill#skills/_template/SKILL.md",
       "name": "skill-template",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "template/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/_template/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/alipay-upload/SKILL.md",
-      "name": "alipay-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/alipay-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/agent-team/agent-team/SKILL.md",
+      "name": "agent-team",
+      "repository": "anbeime/skill",
+      "path": "skills/agent-team/agent-team/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/baijiahao-upload/SKILL.md",
-      "name": "baijiahao-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/baijiahao-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/agentkit-multimedia-shopping/agentkit-multimedia-shopping/SKILL.md",
+      "name": "agentkit-multimedia-shopping",
+      "repository": "anbeime/skill",
+      "path": "skills/agentkit-multimedia-shopping/agentkit-multimedia-shopping/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/bilibili-upload/SKILL.md",
-      "name": "bilibili-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/bilibili-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/anatomy/anatomy/SKILL.md",
+      "name": "anatomy",
+      "repository": "anbeime/skill",
+      "path": "skills/anatomy/anatomy/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/dayu-upload/SKILL.md",
-      "name": "dayu-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/dayu-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/ancient-rap-battle/ancient-rap-battle/SKILL.md",
+      "name": "ancient-rap-battle",
+      "repository": "anbeime/skill",
+      "path": "skills/ancient-rap-battle/ancient-rap-battle/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/douyin-upload/SKILL.md",
-      "name": "douyin-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/douyin-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/antinet-doc-parse/SKILL.md",
+      "name": "antinet-doc-parse",
+      "repository": "anbeime/skill",
+      "path": "skills/antinet-doc-parse/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/facebook-upload/SKILL.md",
-      "name": "facebook-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/facebook-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/antinet-four-color-cards/SKILL.md",
+      "name": "antinet-four-color-cards",
+      "repository": "anbeime/skill",
+      "path": "skills/antinet-four-color-cards/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/hupu-upload/SKILL.md",
-      "name": "hupu-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/hupu-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/antinet-provenance/SKILL.md",
+      "name": "antinet-provenance",
+      "repository": "anbeime/skill",
+      "path": "skills/antinet-provenance/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/instagram-upload/SKILL.md",
-      "name": "instagram-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/instagram-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/antinet-security-scan/SKILL.md",
+      "name": "antinet-security-scan",
+      "repository": "anbeime/skill",
+      "path": "skills/antinet-security-scan/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/kuaishou-upload/SKILL.md",
-      "name": "kuaishou-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/kuaishou-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/anything2explainer/anything2explainer/SKILL.md",
+      "name": "anything2explainer",
+      "repository": "anbeime/skill",
+      "path": "skills/anything2explainer/anything2explainer/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/meta-upload/SKILL.md",
-      "name": "meta-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/meta-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/archify/SKILL.md",
+      "name": "archify",
+      "repository": "anbeime/skill",
+      "path": "skills/archify/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/social-auto-upload/SKILL.md",
-      "name": "social-auto-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/social-auto-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/article-illustrator/article-illustrator/SKILL.md",
+      "name": "article-illustrator",
+      "repository": "anbeime/skill",
+      "path": "skills/article-illustrator/article-illustrator/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/tencent-upload/SKILL.md",
-      "name": "tencent-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/tencent-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/atutun-xhs-cover/atutun-xhs-cover/SKILL.md",
+      "name": "atutun-xhs-cover",
+      "repository": "anbeime/skill",
+      "path": "skills/atutun-xhs-cover/atutun-xhs-cover/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/tiktok-upload/SKILL.md",
-      "name": "tiktok-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/tiktok-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/awesome-jev/awesome-jev/SKILL.md",
+      "name": "awesome-jev",
+      "repository": "anbeime/skill",
+      "path": "skills/awesome-jev/awesome-jev/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/weibo-upload/SKILL.md",
-      "name": "weibo-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/weibo-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/bedtime-story/bedtime-story/SKILL.md",
+      "name": "bedtime-story",
+      "repository": "anbeime/skill",
+      "path": "skills/bedtime-story/bedtime-story/SKILL.md",
       "existingPage": true
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/xiaohongshu-upload/SKILL.md",
-      "name": "xiaohongshu-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/xiaohongshu-upload/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "dreammis/social-auto-upload#skills/xueqiu-upload/SKILL.md",
-      "name": "xueqiu-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/xueqiu-upload/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "dreammis/social-auto-upload#skills/youtube-upload/SKILL.md",
-      "name": "youtube-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/youtube-upload/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "dreammis/social-auto-upload#skills/zhihu-upload/SKILL.md",
-      "name": "zhihu-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/zhihu-upload/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "microsoft/playwright-cli#skills/playwright-cli/SKILL.md",
-      "name": "playwright-cli",
-      "repository": "microsoft/playwright-cli",
-      "path": "skills/playwright-cli/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "krillinai/opencreator#apps/daemon/runtime/opencreator-runtime/SKILL.md",
-      "name": "opencreator-runtime",
-      "repository": "krillinai/opencreator",
-      "path": "apps/daemon/runtime/opencreator-runtime/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-cli/SKILL.md",
-      "name": "krillinai-cli",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-cli/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-cover/SKILL.md",
-      "name": "krillinai-cover",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-cover/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-pipeline/SKILL.md",
-      "name": "krillinai-pipeline",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-pipeline/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-render-horizontal/SKILL.md",
-      "name": "krillinai-render-horizontal",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-render-horizontal/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-render-vertical/SKILL.md",
-      "name": "krillinai-render-vertical",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-render-vertical/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-subtitle/SKILL.md",
-      "name": "krillinai-subtitle",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-subtitle/SKILL.md",
-      "existingPage": true
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-tts/SKILL.md",
-      "name": "krillinai-tts",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-tts/SKILL.md",
+      "skillKey": "anbeime/skill#skills/chrome-automation/chrome-automation/SKILL.md",
+      "name": "chrome-automation",
+      "repository": "anbeime/skill",
+      "path": "skills/chrome-automation/chrome-automation/SKILL.md",
       "existingPage": true
     }
   ],
@@ -714,109 +952,1173 @@
       "repository": "vercel-labs/agent-browser",
       "path": "skill-data/poppy/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
       "skillKey": "heygen-com/hyperframes#skills/community/agent-wrapped/SKILL.md",
       "repository": "heygen-com/hyperframes",
       "path": "skills/community/agent-wrapped/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/wechat-upload/SKILL.md",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/wechat-upload/SKILL.md",
+      "skillKey": "jakubkrehel/skills#skills/build-design/SKILL.md",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/build-design/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "microsoft/playwright-cli#.claude/skills/dev/SKILL.md",
-      "repository": "microsoft/playwright-cli",
-      "path": ".claude/skills/dev/SKILL.md",
+      "skillKey": "jakubkrehel/skills#skills/explain-interface/SKILL.md",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/explain-interface/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "krillinai/opencreator#.agents/skills/oc-bugfix/SKILL.md",
-      "repository": "krillinai/opencreator",
-      "path": ".agents/skills/oc-bugfix/SKILL.md",
+      "skillKey": "jakubkrehel/skills#skills/interface-review/SKILL.md",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/interface-review/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "krillinai/opencreator#.agents/skills/oc-deploy/SKILL.md",
-      "repository": "krillinai/opencreator",
-      "path": ".agents/skills/oc-deploy/SKILL.md",
+      "skillKey": "jakubkrehel/skills#skills/state-machine/SKILL.md",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/state-machine/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "krillinai/opencreator#.agents/skills/oc-pr/SKILL.md",
-      "repository": "krillinai/opencreator",
-      "path": ".agents/skills/oc-pr/SKILL.md",
+      "skillKey": "jakubkrehel/skills#skills/upskill/SKILL.md",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/upskill/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "krillinai/opencreator#.agents/skills/oc-verify/SKILL.md",
-      "repository": "krillinai/opencreator",
-      "path": ".agents/skills/oc-verify/SKILL.md",
+      "skillKey": "jakubkrehel/skills#skills/variant/SKILL.md",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/variant/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "krillinai/opencreator#packages/writing-templates/templates/community/khazix-writer/skill/SKILL.md",
-      "repository": "krillinai/opencreator",
-      "path": "packages/writing-templates/templates/community/khazix-writer/skill/SKILL.md",
+      "skillKey": "jakubkrehel/skills#skills/viewport-audit/SKILL.md",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/viewport-audit/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "krillinai/opencreator#packages/writing-templates/templates/community/research-paper-writing/skill/SKILL.md",
-      "repository": "krillinai/opencreator",
-      "path": "packages/writing-templates/templates/community/research-paper-writing/skill/SKILL.md",
+      "skillKey": "aden-hive/hive#.claude/skills/queen-colony-debug/SKILL.md",
+      "repository": "aden-hive/hive",
+      "path": ".claude/skills/queen-colony-debug/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "krillinai/opencreator#packages/writing-templates/templates/community/sun-style-writing/skill/SKILL.md",
-      "repository": "krillinai/opencreator",
-      "path": "packages/writing-templates/templates/community/sun-style-writing/skill/SKILL.md",
+      "skillKey": "aden-hive/hive#.claude/skills/test-reporting/SKILL.md",
+      "repository": "aden-hive/hive",
+      "path": ".claude/skills/test-reporting/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "krillinai/opencreator#packages/writing-templates/templates/official/insight/skill/SKILL.md",
-      "repository": "krillinai/opencreator",
-      "path": "packages/writing-templates/templates/official/insight/skill/SKILL.md",
+      "skillKey": "aden-hive/hive#.claude/skills/triage-issue/SKILL.md",
+      "repository": "aden-hive/hive",
+      "path": ".claude/skills/triage-issue/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "krillinai/opencreator#packages/writing-templates/templates/official/news-analysis/skill/SKILL.md",
-      "repository": "krillinai/opencreator",
-      "path": "packages/writing-templates/templates/official/news-analysis/skill/SKILL.md",
+      "skillKey": "anbeime/skill#skills/agent-reach/agent_reach/skill/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/agent-reach/agent_reach/skill/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "krillinai/opencreator#packages/writing-templates/templates/official/story/skill/SKILL.md",
-      "repository": "krillinai/opencreator",
-      "path": "packages/writing-templates/templates/official/story/skill/SKILL.md",
+      "skillKey": "anbeime/skill#skills/caveman/plugins/caveman/skills/cavecrew/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/plugins/caveman/skills/cavecrew/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
     },
     {
-      "skillKey": "krillinai/opencreator#packages/writing-templates/templates/official/tutorial/skill/SKILL.md",
-      "repository": "krillinai/opencreator",
-      "path": "packages/writing-templates/templates/official/tutorial/skill/SKILL.md",
+      "skillKey": "anbeime/skill#skills/caveman/plugins/caveman/skills/caveman-compress/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/plugins/caveman/skills/caveman-compress/SKILL.md",
       "reason": "observation_no_individual_hotness_evidence",
-      "at": "2026-12-19T20:04:30.279Z"
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/plugins/caveman/skills/caveman-stats/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/plugins/caveman/skills/caveman-stats/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/plugins/caveman/skills/caveman/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/plugins/caveman/skills/caveman/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/plugins/caveman/skills/megacave/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/plugins/caveman/skills/megacave/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/plugins/caveman/skills/ultracave/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/plugins/caveman/skills/ultracave/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/cavecrew/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/cavecrew/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman-commit/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-commit/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman-compress/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-compress/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman-discover/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-discover/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman-evidence-review/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-evidence-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman-explore/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-explore/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman-help/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-help/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman-learn/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-learn/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman-manage/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-manage/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman-optimize/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-optimize/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman-review/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-review/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman-setup/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-setup/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman-stats/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-stats/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/caveman/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/investigate-first/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/investigate-first/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/lean-build/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/lean-build/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/megacave/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/megacave/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/migration/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/migration/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/safe-refactor/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/safe-refactor/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/surgical-patch/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/surgical-patch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/ultracave/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/ultracave/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/caveman/skills/verify-and-stop/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/caveman/skills/verify-and-stop/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/3MF/agent-harness/cli_anything/threemf/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/3MF/agent-harness/cli_anything/threemf/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/QGIS/agent-harness/cli_anything/qgis/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/QGIS/agent-harness/cli_anything/qgis/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/adguardhome/agent-harness/cli_anything/adguardhome/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/adguardhome/agent-harness/cli_anything/adguardhome/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/anygen/agent-harness/cli_anything/anygen/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/anygen/agent-harness/cli_anything/anygen/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/audacity/agent-harness/cli_anything/audacity/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/audacity/agent-harness/cli_anything/audacity/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/blender/agent-harness/cli_anything/blender/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/blender/agent-harness/cli_anything/blender/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/browser/agent-harness/cli_anything/browser/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/browser/agent-harness/cli_anything/browser/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/calibre/agent-harness/cli_anything/calibre/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/calibre/agent-harness/cli_anything/calibre/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/cc-switch/agent-harness/cli_anything/ccswitch/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/cc-switch/agent-harness/cli_anything/ccswitch/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/chromadb/agent-harness/cli_anything/chromadb/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/chromadb/agent-harness/cli_anything/chromadb/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/cli-hub-matrix/3d-cad/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/cli-hub-matrix/3d-cad/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/cli-hub-matrix/game-development/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/cli-hub-matrix/game-development/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/cli-hub-matrix/image-design/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/cli-hub-matrix/image-design/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/cli-hub-matrix/knowledge-research/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/cli-hub-matrix/knowledge-research/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/cli-hub-matrix/video-creation/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/cli-hub-matrix/video-creation/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/cli-hub-meta-skill/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/cli-hub-meta-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/cloudanalyzer/agent-harness/cli_anything/cloudanalyzer/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/cloudanalyzer/agent-harness/cli_anything/cloudanalyzer/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/cloudcompare/agent-harness/cli_anything/cloudcompare/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/cloudcompare/agent-harness/cli_anything/cloudcompare/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/codex-skill/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/codex-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/comfyui/agent-harness/cli_anything/comfyui/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/comfyui/agent-harness/cli_anything/comfyui/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/cursor-plugin/skills/cli-anything-generator/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/cursor-plugin/skills/cli-anything-generator/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/dify-workflow/agent-harness/cli_anything/dify_workflow/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/dify-workflow/agent-harness/cli_anything/dify_workflow/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/drawio/agent-harness/cli_anything/drawio/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/drawio/agent-harness/cli_anything/drawio/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/eez-studio/agent-harness/cli_anything/eez_studio/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/eez-studio/agent-harness/cli_anything/eez_studio/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/eth2-quickstart/agent-harness/cli_anything/eth2_quickstart/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/eth2-quickstart/agent-harness/cli_anything/eth2_quickstart/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/exa/agent-harness/cli_anything/exa/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/exa/agent-harness/cli_anything/exa/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/firefly-iii/agent-harness/cli_anything/firefly_iii/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/firefly-iii/agent-harness/cli_anything/firefly_iii/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/firefly-iii/agent-harness/skills/cli-anything-firefly-iii/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/firefly-iii/agent-harness/skills/cli-anything-firefly-iii/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/freecad/agent-harness/cli_anything/freecad/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/freecad/agent-harness/cli_anything/freecad/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/gimp/agent-harness/cli_anything/gimp/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/gimp/agent-harness/cli_anything/gimp/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/godot/agent-harness/cli_anything/godot/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/godot/agent-harness/cli_anything/godot/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/hermes-skill/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/hermes-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/inkscape/agent-harness/cli_anything/inkscape/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/inkscape/agent-harness/cli_anything/inkscape/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/intelwatch/agent-harness/cli_anything/intelwatch/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/intelwatch/agent-harness/cli_anything/intelwatch/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/iterm2/agent-harness/cli_anything/iterm2_ctl/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/iterm2/agent-harness/cli_anything/iterm2_ctl/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/joplin/agent-harness/cli_anything/joplin/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/joplin/agent-harness/cli_anything/joplin/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/jumpserver/agent-harness/cli_anything/jumpserver/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/jumpserver/agent-harness/cli_anything/jumpserver/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/kdenlive/agent-harness/cli_anything/kdenlive/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/kdenlive/agent-harness/cli_anything/kdenlive/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/krita/agent-harness/cli_anything/krita/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/krita/agent-harness/cli_anything/krita/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/libreoffice/agent-harness/cli_anything/libreoffice/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/libreoffice/agent-harness/cli_anything/libreoffice/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/live2d/agent-harness/cli_anything/live2d/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/live2d/agent-harness/cli_anything/live2d/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/lldb/agent-harness/cli_anything/lldb/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/lldb/agent-harness/cli_anything/lldb/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/macrocli/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/macrocli/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/macrocli/agent-harness/cli_anything/macrocli/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/macrocli/agent-harness/cli_anything/macrocli/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/mailchimp/agent-harness/cli_anything/mailchimp/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/mailchimp/agent-harness/cli_anything/mailchimp/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/mermaid/agent-harness/cli_anything/mermaid/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/mermaid/agent-harness/cli_anything/mermaid/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/minimax/agent-harness/cli_anything/minimax/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/minimax/agent-harness/cli_anything/minimax/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/mubu/agent-harness/cli_anything/mubu/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/mubu/agent-harness/cli_anything/mubu/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/musescore/agent-harness/cli_anything/musescore/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/musescore/agent-harness/cli_anything/musescore/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/n8n/agent-harness/cli_anything/n8n/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/n8n/agent-harness/cli_anything/n8n/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/notebooklm/agent-harness/cli_anything/notebooklm/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/notebooklm/agent-harness/cli_anything/notebooklm/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/novita/agent-harness/cli_anything/novita/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/novita/agent-harness/cli_anything/novita/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/nsight-graphics/agent-harness/cli_anything/nsight_graphics/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/nsight-graphics/agent-harness/cli_anything/nsight_graphics/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/nslogger/agent-harness/cli_anything/nslogger/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/nslogger/agent-harness/cli_anything/nslogger/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/obs-studio/agent-harness/cli_anything/obs_studio/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/obs-studio/agent-harness/cli_anything/obs_studio/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/obsidian/agent-harness/cli_anything/obsidian/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/obsidian/agent-harness/cli_anything/obsidian/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/ollama/agent-harness/cli_anything/ollama/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/ollama/agent-harness/cli_anything/ollama/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/openrefine/agent-harness/cli_anything/openrefine/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/openrefine/agent-harness/cli_anything/openrefine/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/openrefine/agent-harness/skills/cli-anything-openrefine/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/openrefine/agent-harness/skills/cli-anything-openrefine/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/openscreen/agent-harness/cli_anything/openscreen/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/openscreen/agent-harness/cli_anything/openscreen/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/pm2/agent-harness/cli_anything/pm2/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/pm2/agent-harness/cli_anything/pm2/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/quietshrink/agent-harness/cli_anything/quietshrink/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/quietshrink/agent-harness/cli_anything/quietshrink/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/reasonix-skill/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/reasonix-skill/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/rekordbox/agent-harness/cli_anything/rekordbox/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/rekordbox/agent-harness/cli_anything/rekordbox/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/renderdoc/agent-harness/cli_anything/renderdoc/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/renderdoc/agent-harness/cli_anything/renderdoc/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/rms/agent-harness/cli_anything/rms/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/rms/agent-harness/cli_anything/rms/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/safari/agent-harness/cli_anything/safari/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/safari/agent-harness/cli_anything/safari/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/sbox/agent-harness/cli_anything/sbox/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/sbox/agent-harness/cli_anything/sbox/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/seaclip/agent-harness/cli_anything/seaclip/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/seaclip/agent-harness/cli_anything/seaclip/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/shotcut/agent-harness/cli_anything/shotcut/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/shotcut/agent-harness/cli_anything/shotcut/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/siyuan/agent-harness/cli_anything/siyuan/skills/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/siyuan/agent-harness/cli_anything/siyuan/skills/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-adguardhome/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-adguardhome/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-anygen/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-anygen/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-audacity/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-audacity/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-blender/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-blender/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-browser/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-browser/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-calibre/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-calibre/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-ccswitch/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-ccswitch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-chromadb/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-chromadb/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-cloudanalyzer/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-cloudanalyzer/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-cloudcompare/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-cloudcompare/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-comfyui/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-comfyui/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-dify-workflow/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-dify-workflow/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-drawio/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-drawio/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-eez-studio/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-eez-studio/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-eth2-quickstart/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-eth2-quickstart/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-exa/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-exa/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-firefly-iii/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-firefly-iii/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-freecad/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-freecad/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-gimp/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-gimp/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-godot/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-godot/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-inkscape/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-inkscape/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-intelwatch/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-intelwatch/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-iterm2-ctl/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-iterm2-ctl/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-iterm2/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-iterm2/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-joplin/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-joplin/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-jumpserver/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-jumpserver/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-kdenlive/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-kdenlive/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-krita/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-krita/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-libreoffice/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-libreoffice/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-live2d/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-live2d/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-lldb/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-lldb/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-macrocli/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-macrocli/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-mailchimp/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-mailchimp/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-mermaid/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-mermaid/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-minimax/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-minimax/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-mubu/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-mubu/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-musescore/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-musescore/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-n8n/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-n8n/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-notebooklm/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-notebooklm/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-novita/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-novita/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-nsight-graphics/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-nsight-graphics/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-nslogger/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-nslogger/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-obs-studio/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-obs-studio/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-obsidian/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-obsidian/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-ollama/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-ollama/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-openrefine/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-openrefine/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-openscreen/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-openscreen/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-pm2/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-pm2/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-qgis/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-qgis/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-quietshrink/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-quietshrink/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-rekordbox/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-rekordbox/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-renderdoc/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-renderdoc/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-rms/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-rms/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/cli-anything/skills/cli-anything-safari/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/cli-anything/skills/cli-anything-safari/SKILL.md",
+      "reason": "observation_no_individual_hotness_evidence",
+      "at": "2026-12-20T20:04:25.066Z"
     }
   ],
   "removed": [],
   "merged": [
+    {
+      "skillKey": "anbeime/skill#skills/awesome-jev/awesome-jev/skills/awesome-jev/SKILL.md",
+      "primarySkillKey": "anbeime/skill#skills/awesome-jev/awesome-jev/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/awesome-jev/awesome-jev/skills/awesome-jev/SKILL.md",
+      "reason": "identical-source-sha256"
+    },
     {
       "skillKey": "heygen-com/hyperframes#.claude/skills/captions-overlay/SKILL.md",
       "primarySkillKey": "heygen-com/hyperframes#.agents/skills/captions-overlay/SKILL.md",
@@ -1199,466 +2501,746 @@
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "teng-lin/notebooklm-py#SKILL.md",
-      "name": "notebooklm",
-      "repository": "teng-lin/notebooklm-py",
+      "skillKey": "jakubkrehel/skills#skills/afk/SKILL.md",
+      "name": "afk",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/afk/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-accessibility/SKILL.md",
+      "name": "better-accessibility",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-accessibility/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-colors/SKILL.md",
+      "name": "better-colors",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-colors/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-interface/SKILL.md",
+      "name": "better-interface",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-interface/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-layout/SKILL.md",
+      "name": "better-layout",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-layout/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-motion/SKILL.md",
+      "name": "better-motion",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-motion/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-typography/SKILL.md",
+      "name": "better-typography",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-typography/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-ui/SKILL.md",
+      "name": "better-ui",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-ui/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/better-writing/SKILL.md",
+      "name": "better-writing",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/better-writing/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "jakubkrehel/skills#skills/break/SKILL.md",
+      "name": "break",
+      "repository": "jakubkrehel/skills",
+      "path": "skills/break/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agents365-ai/drawio-skill#skills/drawio-skill/SKILL.md",
+      "name": "drawio-skill",
+      "repository": "agents365-ai/drawio-skill",
+      "path": "skills/drawio-skill/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/autoresearch/SKILL.md",
+      "name": "autoresearch",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/autoresearch/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/canvas/SKILL.md",
+      "name": "canvas",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/canvas/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/defuddle/SKILL.md",
+      "name": "defuddle",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/defuddle/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/obsidian-bases/SKILL.md",
+      "name": "obsidian-bases",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/obsidian-bases/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/obsidian-markdown/SKILL.md",
+      "name": "obsidian-markdown",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/obsidian-markdown/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/save/SKILL.md",
+      "name": "save",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/save/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/think/SKILL.md",
+      "name": "think",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/think/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-cli/SKILL.md",
+      "name": "wiki-cli",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-cli/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-fold/SKILL.md",
+      "name": "wiki-fold",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-fold/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-ingest/SKILL.md",
+      "name": "wiki-ingest",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-ingest/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-lint/SKILL.md",
+      "name": "wiki-lint",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-lint/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-mode/SKILL.md",
+      "name": "wiki-mode",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-mode/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-query/SKILL.md",
+      "name": "wiki-query",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-query/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki-retrieve/SKILL.md",
+      "name": "wiki-retrieve",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki-retrieve/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "agricidaniel/claude-obsidian#skills/wiki/SKILL.md",
+      "name": "wiki",
+      "repository": "agricidaniel/claude-obsidian",
+      "path": "skills/wiki/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "nicobailon/visual-explainer#plugins/visual-explainer/SKILL.md",
+      "name": "visual-explainer",
+      "repository": "nicobailon/visual-explainer",
+      "path": "plugins/visual-explainer/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/build-artifacts/SKILL.md",
+      "name": "shipping-build-artifacts",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/build-artifacts/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/ci-pipeline-synthesizer/SKILL.md",
+      "name": "ci-pipeline-synthesizer",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/ci-pipeline-synthesizer/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/code-review/SKILL.md",
+      "name": "reviewing-ffmpeg-skill-changes",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/code-review/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/concurrent-branches/SKILL.md",
+      "name": "concurrent-branches",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/concurrent-branches/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/cross-surface-changes/SKILL.md",
+      "name": "shipping-across-surfaces",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/cross-surface-changes/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/defect-reports/SKILL.md",
+      "name": "writing-defect-reports",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/defect-reports/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/destructive-operations/SKILL.md",
+      "name": "guarding-destructive-operations",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/destructive-operations/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/edge-probe/SKILL.md",
+      "name": "probing-edge-values",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/edge-probe/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/first-try-probe/SKILL.md",
+      "name": "probing-first-try-use",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/first-try-probe/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/git-hygiene/SKILL.md",
+      "name": "keeping-git-repos-clean",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/git-hygiene/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/github-actions/SKILL.md",
+      "name": "running-github-actions-efficiently",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/github-actions/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/mcp-server-design/SKILL.md",
+      "name": "building-python-mcp-servers",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/mcp-server-design/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/release-management/SKILL.md",
+      "name": "managing-python-releases",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/release-management/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/reproducing-ci-locally/SKILL.md",
+      "name": "reproducing-ci-locally",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/reproducing-ci-locally/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/review-page-ui/SKILL.md",
+      "name": "building-the-review-page",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/review-page-ui/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/sibling-sweep/SKILL.md",
+      "name": "sweeping-defect-siblings",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/sibling-sweep/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#.claude/skills/verifying-external-behavior/SKILL.md",
+      "name": "verifying-external-behavior",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": ".claude/skills/verifying-external-behavior/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "kajisho5/ffmpeg-skill#SKILL.md",
+      "name": "ffmpeg-skill",
+      "repository": "kajisho5/ffmpeg-skill",
       "path": "SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "op7418/guizang-ppt-skill#SKILL.md",
-      "name": "guizang-ppt-skill",
-      "repository": "op7418/guizang-ppt-skill",
+      "skillKey": "kajisho5/ffmpeg-skill#skills/ffmpeg-skill/SKILL.md",
+      "name": "ffmpeg-skill",
+      "repository": "kajisho5/ffmpeg-skill",
+      "path": "skills/ffmpeg-skill/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "janestreet/agent_skills#socratic-tutor/SKILL.md",
+      "name": "socratic-tutor",
+      "repository": "janestreet/agent_skills",
+      "path": "socratic-tutor/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#.claude/skills/browser-edge-cases/SKILL.md",
+      "name": "browser-edge-cases",
+      "repository": "aden-hive/hive",
+      "path": ".claude/skills/browser-edge-cases/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/browser-automation/SKILL.md",
+      "name": "hive.browser-automation",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/browser-automation/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/colony-progress-tracker/SKILL.md",
+      "name": "hive.colony-progress-tracker",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/colony-progress-tracker/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/context-preservation/SKILL.md",
+      "name": "hive.context-preservation",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/context-preservation/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/error-recovery/SKILL.md",
+      "name": "hive.error-recovery",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/error-recovery/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/image-generation/SKILL.md",
+      "name": "hive.image-generation",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/image-generation/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/note-taking/SKILL.md",
+      "name": "hive.note-taking",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/note-taking/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/pdf/SKILL.md",
+      "name": "hive.pdf",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/pdf/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/quality-monitor/SKILL.md",
+      "name": "hive.quality-monitor",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/quality-monitor/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/slack-notifications-setup/SKILL.md",
+      "name": "hive.slack-notifications-setup",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/slack-notifications-setup/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/telegram-notifications-setup/SKILL.md",
+      "name": "hive.telegram-notifications-setup",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/telegram-notifications-setup/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/worker-delegation/SKILL.md",
+      "name": "hive.worker-delegation",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/worker-delegation/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_default_skills/writing-hive-skills/SKILL.md",
+      "name": "hive.writing-hive-skills",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_default_skills/writing-hive-skills/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/chart-creation-foundations/SKILL.md",
+      "name": "hive.chart-creation-foundations",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/chart-creation-foundations/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/linkedin-automation/SKILL.md",
+      "name": "hive.linkedin-automation",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/linkedin-automation/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/terminal-tools-foundations/SKILL.md",
+      "name": "hive.terminal-tools-foundations",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/terminal-tools-foundations/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/terminal-tools-fs-search/SKILL.md",
+      "name": "hive.terminal-tools-fs-search",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/terminal-tools-fs-search/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/terminal-tools-job-control/SKILL.md",
+      "name": "hive.terminal-tools-job-control",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/terminal-tools-job-control/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/terminal-tools-pty-sessions/SKILL.md",
+      "name": "hive.terminal-tools-pty-sessions",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/terminal-tools-pty-sessions/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "aden-hive/hive#core/framework/skills/_preset_skills/terminal-tools-troubleshooting/SKILL.md",
+      "name": "hive.terminal-tools-troubleshooting",
+      "repository": "aden-hive/hive",
+      "path": "core/framework/skills/_preset_skills/terminal-tools-troubleshooting/SKILL.md",
+      "existingPage": true,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "anbeime/skill#SKILL.md",
+      "name": "xiaoyue-companion",
+      "repository": "anbeime/skill",
       "path": "SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "latent-spaces/brag#skills/brag-slim/SKILL.md",
-      "name": "brag-slim",
-      "repository": "latent-spaces/brag",
-      "path": "skills/brag-slim/SKILL.md",
+      "skillKey": "anbeime/skill#antinet-agentteams/skills/doc-parse/SKILL.md",
+      "name": "doc-parse",
+      "repository": "anbeime/skill",
+      "path": "antinet-agentteams/skills/doc-parse/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "latent-spaces/brag#skills/brag/SKILL.md",
-      "name": "brag",
-      "repository": "latent-spaces/brag",
-      "path": "skills/brag/SKILL.md",
+      "skillKey": "anbeime/skill#antinet-agentteams/skills/four-color-cards/SKILL.md",
+      "name": "four-color-cards",
+      "repository": "anbeime/skill",
+      "path": "antinet-agentteams/skills/four-color-cards/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "microsoft/skillopt#plugins/claude-code/skills/skillopt-sleep/SKILL.md",
-      "name": "skillopt-sleep",
-      "repository": "microsoft/skillopt",
-      "path": "plugins/claude-code/skills/skillopt-sleep/SKILL.md",
+      "skillKey": "anbeime/skill#antinet-agentteams/skills/provenance/SKILL.md",
+      "name": "provenance",
+      "repository": "anbeime/skill",
+      "path": "antinet-agentteams/skills/provenance/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "microsoft/skillopt#plugins/codex/skills/skillopt-sleep/SKILL.md",
-      "name": "skillopt-sleep",
-      "repository": "microsoft/skillopt",
-      "path": "plugins/codex/skills/skillopt-sleep/SKILL.md",
+      "skillKey": "anbeime/skill#antinet-agentteams/skills/security-scan/SKILL.md",
+      "name": "security-scan",
+      "repository": "anbeime/skill",
+      "path": "antinet-agentteams/skills/security-scan/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "microsoft/skillopt#plugins/cursor/skills/skillopt-sleep/SKILL.md",
-      "name": "skillopt-sleep",
-      "repository": "microsoft/skillopt",
-      "path": "plugins/cursor/skills/skillopt-sleep/SKILL.md",
+      "skillKey": "anbeime/skill#my-skills/07-微信自动化/wechat-auto-sender/SKILL.md",
+      "name": "wechat-auto-sender",
+      "repository": "anbeime/skill",
+      "path": "my-skills/07-微信自动化/wechat-auto-sender/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "microsoft/skillopt#plugins/dsh/skills/skillopt-sleep/SKILL.md",
-      "name": "skillopt-sleep",
-      "repository": "microsoft/skillopt",
-      "path": "plugins/dsh/skills/skillopt-sleep/SKILL.md",
+      "skillKey": "anbeime/skill#projects/companion-simple/SKILL.md",
+      "name": "xiaoyue-companion",
+      "repository": "anbeime/skill",
+      "path": "projects/companion-simple/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "microsoft/skillopt#plugins/openclaw/SKILL.md",
-      "name": "skillopt-sleep",
-      "repository": "microsoft/skillopt",
-      "path": "plugins/openclaw/SKILL.md",
+      "skillKey": "anbeime/skill#projects/companion-skill/SKILL.md",
+      "name": "companion-skill",
+      "repository": "anbeime/skill",
+      "path": "projects/companion-skill/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#SKILL.md",
-      "name": "context-engineering-collection",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "SKILL.md",
+      "skillKey": "anbeime/skill#skills/RuiC-card-skill/RuiC-card-skill/SKILL.md",
+      "name": "RuiC-card-skill",
+      "repository": "anbeime/skill",
+      "path": "skills/RuiC-card-skill/RuiC-card-skill/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/advanced-evaluation/SKILL.md",
-      "name": "advanced-evaluation",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/advanced-evaluation/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/bdi-mental-states/SKILL.md",
-      "name": "bdi-mental-states",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/bdi-mental-states/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/compaction-control-profiling/SKILL.md",
-      "name": "compaction-control-profiling",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/compaction-control-profiling/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/context-compression/SKILL.md",
-      "name": "context-compression",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/context-compression/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/context-degradation/SKILL.md",
-      "name": "context-degradation",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/context-degradation/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/context-fundamentals/SKILL.md",
-      "name": "context-fundamentals",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/context-fundamentals/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/context-optimization/SKILL.md",
-      "name": "context-optimization",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/context-optimization/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/evaluation/SKILL.md",
-      "name": "evaluation",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/evaluation/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/filesystem-context/SKILL.md",
-      "name": "filesystem-context",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/filesystem-context/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/harness-engineering/SKILL.md",
-      "name": "harness-engineering",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/harness-engineering/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/hosted-agents/SKILL.md",
-      "name": "hosted-agents",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/hosted-agents/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/instruction-surface-security/SKILL.md",
-      "name": "instruction-surface-security",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/instruction-surface-security/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/latent-briefing/SKILL.md",
-      "name": "latent-briefing",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/latent-briefing/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/long-horizon-prompting/SKILL.md",
-      "name": "long-horizon-prompting",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/long-horizon-prompting/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/memory-systems/SKILL.md",
-      "name": "memory-systems",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/memory-systems/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/multi-agent-patterns/SKILL.md",
-      "name": "multi-agent-patterns",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/multi-agent-patterns/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/project-development/SKILL.md",
-      "name": "project-development",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/project-development/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/self-improvement-loops/SKILL.md",
-      "name": "self-improvement-loops",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/self-improvement-loops/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/self-managed-context/SKILL.md",
-      "name": "self-managed-context",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/self-managed-context/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#skills/tool-design/SKILL.md",
-      "name": "tool-design",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "skills/tool-design/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "muratcankoylan/agent-skills-for-context-engineering#template/SKILL.md",
+      "skillKey": "anbeime/skill#skills/_template/SKILL.md",
       "name": "skill-template",
-      "repository": "muratcankoylan/agent-skills-for-context-engineering",
-      "path": "template/SKILL.md",
+      "repository": "anbeime/skill",
+      "path": "skills/_template/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/alipay-upload/SKILL.md",
-      "name": "alipay-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/alipay-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/agent-team/agent-team/SKILL.md",
+      "name": "agent-team",
+      "repository": "anbeime/skill",
+      "path": "skills/agent-team/agent-team/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/baijiahao-upload/SKILL.md",
-      "name": "baijiahao-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/baijiahao-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/agentkit-multimedia-shopping/agentkit-multimedia-shopping/SKILL.md",
+      "name": "agentkit-multimedia-shopping",
+      "repository": "anbeime/skill",
+      "path": "skills/agentkit-multimedia-shopping/agentkit-multimedia-shopping/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/bilibili-upload/SKILL.md",
-      "name": "bilibili-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/bilibili-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/anatomy/anatomy/SKILL.md",
+      "name": "anatomy",
+      "repository": "anbeime/skill",
+      "path": "skills/anatomy/anatomy/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/dayu-upload/SKILL.md",
-      "name": "dayu-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/dayu-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/ancient-rap-battle/ancient-rap-battle/SKILL.md",
+      "name": "ancient-rap-battle",
+      "repository": "anbeime/skill",
+      "path": "skills/ancient-rap-battle/ancient-rap-battle/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/douyin-upload/SKILL.md",
-      "name": "douyin-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/douyin-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/antinet-doc-parse/SKILL.md",
+      "name": "antinet-doc-parse",
+      "repository": "anbeime/skill",
+      "path": "skills/antinet-doc-parse/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/facebook-upload/SKILL.md",
-      "name": "facebook-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/facebook-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/antinet-four-color-cards/SKILL.md",
+      "name": "antinet-four-color-cards",
+      "repository": "anbeime/skill",
+      "path": "skills/antinet-four-color-cards/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/hupu-upload/SKILL.md",
-      "name": "hupu-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/hupu-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/antinet-provenance/SKILL.md",
+      "name": "antinet-provenance",
+      "repository": "anbeime/skill",
+      "path": "skills/antinet-provenance/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/instagram-upload/SKILL.md",
-      "name": "instagram-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/instagram-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/antinet-security-scan/SKILL.md",
+      "name": "antinet-security-scan",
+      "repository": "anbeime/skill",
+      "path": "skills/antinet-security-scan/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/kuaishou-upload/SKILL.md",
-      "name": "kuaishou-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/kuaishou-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/anything2explainer/anything2explainer/SKILL.md",
+      "name": "anything2explainer",
+      "repository": "anbeime/skill",
+      "path": "skills/anything2explainer/anything2explainer/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/meta-upload/SKILL.md",
-      "name": "meta-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/meta-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/archify/SKILL.md",
+      "name": "archify",
+      "repository": "anbeime/skill",
+      "path": "skills/archify/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/social-auto-upload/SKILL.md",
-      "name": "social-auto-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/social-auto-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/article-illustrator/article-illustrator/SKILL.md",
+      "name": "article-illustrator",
+      "repository": "anbeime/skill",
+      "path": "skills/article-illustrator/article-illustrator/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/tencent-upload/SKILL.md",
-      "name": "tencent-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/tencent-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/atutun-xhs-cover/atutun-xhs-cover/SKILL.md",
+      "name": "atutun-xhs-cover",
+      "repository": "anbeime/skill",
+      "path": "skills/atutun-xhs-cover/atutun-xhs-cover/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/tiktok-upload/SKILL.md",
-      "name": "tiktok-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/tiktok-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/awesome-jev/awesome-jev/SKILL.md",
+      "name": "awesome-jev",
+      "repository": "anbeime/skill",
+      "path": "skills/awesome-jev/awesome-jev/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/weibo-upload/SKILL.md",
-      "name": "weibo-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/weibo-upload/SKILL.md",
+      "skillKey": "anbeime/skill#skills/awesome-jev/awesome-jev/skills/awesome-jev/SKILL.md",
+      "name": "awesome-jev",
+      "repository": "anbeime/skill",
+      "path": "skills/awesome-jev/awesome-jev/skills/awesome-jev/SKILL.md",
+      "existingPage": false,
+      "captureAction": "updated-source"
+    },
+    {
+      "skillKey": "anbeime/skill#skills/bedtime-story/bedtime-story/SKILL.md",
+      "name": "bedtime-story",
+      "repository": "anbeime/skill",
+      "path": "skills/bedtime-story/bedtime-story/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     },
     {
-      "skillKey": "dreammis/social-auto-upload#skills/xiaohongshu-upload/SKILL.md",
-      "name": "xiaohongshu-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/xiaohongshu-upload/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "dreammis/social-auto-upload#skills/xueqiu-upload/SKILL.md",
-      "name": "xueqiu-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/xueqiu-upload/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "dreammis/social-auto-upload#skills/youtube-upload/SKILL.md",
-      "name": "youtube-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/youtube-upload/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "dreammis/social-auto-upload#skills/zhihu-upload/SKILL.md",
-      "name": "zhihu-upload",
-      "repository": "dreammis/social-auto-upload",
-      "path": "skills/zhihu-upload/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "microsoft/playwright-cli#skills/playwright-cli/SKILL.md",
-      "name": "playwright-cli",
-      "repository": "microsoft/playwright-cli",
-      "path": "skills/playwright-cli/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "krillinai/opencreator#apps/daemon/runtime/opencreator-runtime/SKILL.md",
-      "name": "opencreator-runtime",
-      "repository": "krillinai/opencreator",
-      "path": "apps/daemon/runtime/opencreator-runtime/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-cli/SKILL.md",
-      "name": "krillinai-cli",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-cli/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-cover/SKILL.md",
-      "name": "krillinai-cover",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-cover/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-pipeline/SKILL.md",
-      "name": "krillinai-pipeline",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-pipeline/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-render-horizontal/SKILL.md",
-      "name": "krillinai-render-horizontal",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-render-horizontal/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-render-vertical/SKILL.md",
-      "name": "krillinai-render-vertical",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-render-vertical/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-subtitle/SKILL.md",
-      "name": "krillinai-subtitle",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-subtitle/SKILL.md",
-      "existingPage": true,
-      "captureAction": "updated-source"
-    },
-    {
-      "skillKey": "krillinai/opencreator#skills/krillinai-tts/SKILL.md",
-      "name": "krillinai-tts",
-      "repository": "krillinai/opencreator",
-      "path": "skills/krillinai-tts/SKILL.md",
+      "skillKey": "anbeime/skill#skills/chrome-automation/chrome-automation/SKILL.md",
+      "name": "chrome-automation",
+      "repository": "anbeime/skill",
+      "path": "skills/chrome-automation/chrome-automation/SKILL.md",
       "existingPage": true,
       "captureAction": "updated-source"
     }
@@ -1666,12 +3248,12 @@
   "errors": [],
   "publication": {
     "status": "published",
-    "releaseId": "20261219T200714Z",
-    "publishedAt": "2026-12-19T20:37:56.260Z",
+    "releaseId": "20261220T200657Z",
+    "publishedAt": "2026-12-20T20:40:08.040Z",
     "reason": "网站完整发布、代理缓存和公网核验成功。",
-    "collectionStartedAt": "2026-12-19T20:04:30.279Z",
-    "releaseManifest": "output/deploy/20261219T200714Z/site-files.sha256",
-    "manifestSha256": "916b29c733557ed7069e0f9604bb8b663294e2bb32902a143e8378387e3bd5a7",
+    "collectionStartedAt": "2026-12-20T20:04:25.066Z",
+    "releaseManifest": "output/deploy/20261220T200657Z/site-files.sha256",
+    "manifestSha256": "7cc9cf42e4ed2d6029af084af96b30c4c5e374155ee22715bf75618aa4dbe10b",
     "verifiedFiles": 4377
   }
 }
